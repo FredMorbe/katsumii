@@ -62,7 +62,7 @@ export const buildStructuredGraph = ({
       url: softwareUrl,
       description: appDescription,
       applicationCategory: "FinanceApplication",
-      operatingSystem: "Windows 10, Windows 11, macOS 12 or newer",
+      operatingSystem: "Windows 10, Windows 11",
       image: socialImage,
       offers: offersFromTiers(tiers),
       publisher: { "@id": `${siteUrl}/#organization` },

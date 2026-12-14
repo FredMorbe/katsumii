@@ -1,5 +1,5 @@
 import { createRouter, createWebHistory } from "vue-router"
-import { SUPPORTED_LOCALES, localeFromPath, localizedPathForRoute, preferredLocale, rewriteLegacyLocalePath } from "./utils/routes.js"
+import { SUPPORTED_LOCALES, localeFromPath, localizedPathForRoute, preferredLocale, rewriteLegacyLocalePath, routePath } from "./utils/routes.js"
 import { productByKey } from "./utils/products.js"
 
 const FaqPage = () => import("./components/FaqPage.vue")
@@ -21,6 +21,8 @@ const ContactPage = () => import("./components/ContactPage.vue")
 const BugReportPage = () => import("./components/BugReportPage.vue")
 const TermsPage = () => import("./components/TermsPage.vue")
 const SecurityPage = () => import("./components/SecurityPage.vue")
+const DownloadPage = () => import("./components/DownloadPage.vue")
+const ChangelogPage = () => import("./components/ChangelogPage.vue")
 const NotFoundPage = () => import("./components/NotFoundPage.vue")
 const LandingV6 = () => import("./components/LandingV6.vue")
 const SandboxPage = () => import("./components/SandboxPage.vue")
@@ -84,6 +86,8 @@ const router = createRouter({
     withLocale("/privacy",   PrivacyPage,   { titleKey: "common.pageTitles.privacy",   descriptionKey: "common.pageDescriptions.privacy", v6NoBg: true }),
     withLocale("/terms",     TermsPage,     { titleKey: "common.pageTitles.terms",     descriptionKey: "common.pageDescriptions.terms", v6NoBg: true }),
     withLocale("/security",  SecurityPage,  { titleKey: "common.pageTitles.security",  descriptionKey: "common.pageDescriptions.security", v6NoBg: true }),
+    withLocale("/download",  DownloadPage,  { titleKey: "common.pageTitles.download",  descriptionKey: "common.pageDescriptions.download", robots: "noindex, follow", v6NoBg: true }),
+    withLocale("/changelog", ChangelogPage, { titleKey: "common.pageTitles.changelog", descriptionKey: "common.pageDescriptions.changelog", robots: "noindex, follow", v6NoBg: true }),
     withLocale("/welcome",   WelcomePage,   { titleKey: "common.pageTitles.welcome",   descriptionKey: "common.pageDescriptions.welcome", robots: "noindex, follow", v6DimBg: true }),
     { path: `/:locale(${localePattern})/:pathMatch(.*)*`, component: NotFoundPage, meta: { titleKey: "common.pageTitles.notFound", descriptionKey: "common.pageDescriptions.notFound", robots: "noindex, follow", v6DimBg: true } },
     unlocalizedRedirect("/app"),
@@ -106,6 +110,11 @@ const router = createRouter({
     unlocalizedRedirect("/terms"),
     unlocalizedRedirect("/security"),
     unlocalizedRedirect("/welcome"),
+    unlocalizedRedirect("/changelog"),
+    unlocalizedRedirect("/download"),
+    /* the app's lock screen links to /support — help lives on the contact page */
+    { path: `/:locale(${localePattern})/support`, redirect: (to) => routePath("contact", to.params.locale) },
+    { path: "/support", redirect: () => localizedPathForRoute("/contact", preferredLocale()) },
     unlocalizedRedirect("/sandbox"),
     unlocalizedRedirect("/mediacenter"),
     { path: "/:pathMatch(.*)*", component: NotFoundPage, meta: { titleKey: "common.pageTitles.notFound", descriptionKey: "common.pageDescriptions.notFound", robots: "noindex, follow", v6DimBg: true } },

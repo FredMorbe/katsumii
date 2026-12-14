@@ -1,6 +1,6 @@
 # Katsumii
 
-> Katsumii is an offline trading journal for prop firm and funded traders. It runs on your own computer, keeps funded, challenge, personal and backtest trading in four separate modes, tracks prop firm rules per account and turns logged trades into statistics. Data stays in one local file; there is no cloud account. Licenses are a one-time payment (no subscription); a free Demo is available. Supports Windows 10 or newer and macOS 12 or newer.
+> Katsumii is an offline trading journal for prop firm and funded traders. It runs on your own computer, keeps funded, challenge, personal and backtest trading in four separate modes, tracks prop firm rules per account and turns logged trades into statistics. Data stays in one local file; there is no cloud account. Licenses are a one-time payment (no subscription); a free Demo is available. Supports Windows 10 or newer; a macOS version is planned for later.
 
 Pages are available in English (/en/), German (/de/) and Traditional Chinese (/zht/).
 

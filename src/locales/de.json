@@ -99,7 +99,7 @@
         "Klarheit."
       ],
       "sub": "Der Markt erinnert sich nicht an deine Trades. Katsumii schon — jede Regel, jeder Drawdown, jedes Muster, gespeichert auf deinem Rechner und nirgendwo sonst.",
-      "ownership": "Einmal kaufen, ab 49 $. Für immer deins.",
+      "ownership": "Einmal kaufen, ab 19 $. Für immer deins.",
       "ctaPrimary": "Download bald verfügbar",
       "ctaSecondary": "Sieh es in Aktion",
       "scroll": "scrollen"
@@ -296,15 +296,14 @@
   "sysreq": {
     "aria": "Kompatibilität",
     "eyebrow": "Kompatibilität",
-    "headline": "Läuft unter Windows und macOS.",
-    "sub": "Alles funktioniert auf beiden Plattformen identisch — außer dem MetaTrader-5-Sync, der Windows braucht.",
+    "headline": "Läuft unter Windows. macOS folgt später.",
+    "sub": "Katsumii ist zuerst für Windows gebaut. Eine macOS-Version ist geplant, einen Termin gibt es noch nicht.",
     "runsOn": {
       "title": "Läuft auf",
       "items": [
         "Windows 10 oder neuer",
         "Windows 11 empfohlen",
-        "macOS 12 Monterey oder neuer",
-        "Intel/AMD 64-bit und Apple Silicon"
+        "Intel/AMD 64-bit"
       ]
     },
     "requirements": {
@@ -318,7 +317,7 @@
     },
     "integration": {
       "title": "Hinweis zu Integrationen",
-      "body": "Der MetaTrader-5-Sync läuft derzeit nur unter Windows und braucht ein lokal installiertes, laufendes MT5-Terminal. Unter macOS unterstützt Katsumii manuelle Importe, Analytics, Reports, Backups und die unterstützten API-Integrationen."
+      "body": "Der MetaTrader-5-Sync braucht ein lokal installiertes, laufendes MT5-Terminal."
     },
     "api": {
       "title": "API-Zugang",
@@ -1023,7 +1022,7 @@
       "eyebrow": "Tools & Reports",
       "title": "Die Helfer, die du ohnehin in Tabs offen hattest.",
       "sub": "Jeder Schreibtisch füllt sich mit denselben sechs Helfern — Positionsgrößenrechner, R:R-Visualizer, Zeitzonenhelfer. Katsumii liefert sie in der App mit, direkt neben den Daten, auf die sie wirken, und macht aus jedem Filter einen teilbaren Offline-Report.",
-      "note": "In den kostenpflichtigen Lizenzen laufen lokale Backups im Hintergrund nach deinem Zeitplan — stell deinen letzten funktionierenden Stand mit einem Klick wieder her.",
+      "note": "In Professional laufen lokale Backups im Hintergrund nach deinem Zeitplan — stell deinen letzten funktionierenden Stand mit einem Klick wieder her.",
       "items": [
         {
           "name": "R:R-Visualizer",
@@ -1309,12 +1308,12 @@
     "network": {
       "eyebrow": "Was ins Netz geht",
       "title": "Ehrlich zu den wenigen Dingen, die rausgehen.",
-      "sub": "„Local-first“ ist eine Behauptung, die man ausbuchstabieren sollte. Hier ist jeder Teil von Katsumii, der ins Internet kann, und was er sendet. Deine Trade-Historie steht nicht auf dieser Liste — und jeder dieser Punkte funktioniert weiter oder scheitert leise, wenn du offline bist.",
+      "sub": "„Local-first“ ist eine Behauptung, die man ausbuchstabieren sollte. Hier ist jeder Teil von Katsumii, der ins Internet kann, und was er sendet. Deine Trade-Historie steht nicht auf dieser Liste. Offline warten Updates und Sync einfach; nur die Lizenzprüfung muss mindestens alle 7 Tage gelingen.",
       "rows": [
         {
           "name": "Lizenzprüfung",
           "tag": "Gelegentlich",
-          "copy": "Prüft deinen Lizenzschlüssel. Sendet den Schlüssel und nichts über deine Trades. Getrennt davon, wo das Journal liegt."
+          "copy": "Prüft deine Lizenz etwa alle drei Tage. Sendet den Schlüssel und eine Gerätekennung, nichts über deine Trades. Nach 7 Tagen ohne erfolgreiche Prüfung sperrt die App, bis wieder eine Verbindung möglich ist."
         },
         {
           "name": "Update-Prüfung",
@@ -1336,12 +1335,12 @@
     "backups": {
       "eyebrow": "Backups",
       "title": "Lokal heißt nicht zerbrechlich.",
-      "sub": "Der ehrliche Preis dafür, dass dir deine Daten gehören: Niemand sonst hält eine Kopie. Die kostenpflichtigen Lizenzen schließen diese Lücke für dich — ein Hintergrundtask schreibt Snapshots neben deine Datenbank, nach dem Zeitplan, den du wählst, und du kannst jederzeit von Hand eine vollständige Kopie exportieren.",
+      "sub": "Der ehrliche Preis dafür, dass dir deine Daten gehören: Niemand sonst hält eine Kopie. Professional schließt diese Lücke für dich: Ein Hintergrundtask schreibt nach deinem Zeitplan Snapshots neben die Datenbank. Eine vollständige Kopie von Hand exportieren kannst du in jeder Edition.",
       "note": "Snapshots schützen vor Beschädigung und Fehlern — nicht vor einem verlorenen Laptop. Halte eine Kopie woanders; die Datei ist klein genug, um überall hinzupassen.",
       "steps": [
         {
           "title": "Automatische Snapshots",
-          "copy": "In den kostenpflichtigen Lizenzen kopiert ein Hintergrundtask die Datenbank nach deinem Zeitplan — wöchentlich, monatlich oder beides — und behält so viele Kopien, wie du festlegst."
+          "copy": "In Professional kopiert ein Hintergrundtask die Datenbank nach deinem Zeitplan — wöchentlich, monatlich oder beides — und behält so viele Kopien, wie du vorgibst."
         },
         {
           "title": "Export auf Zuruf",
@@ -1763,7 +1762,7 @@
       },
       {
         "title": "Offline nutzbar",
-        "text": "Kein Cloud-Account erforderlich."
+        "text": "Bezahlte Lizenzen werden alle paar Tage online geprüft und laufen bis zu 7 Tage offline weiter."
       },
       {
         "title": "Upgrade-Pfad",
@@ -1774,7 +1773,7 @@
       "label": "Preise",
       "headlineA": "Einmal zahlen.",
       "headlineB": "Für immer deins.",
-      "description": "Keine Abos, kein Cloud-Konto, keine Daten, die deinen Rechner verlassen. Wähle die Version, die zu deinem Trading passt."
+      "description": "Keine Abos, kein Cloud-Konto, keine Handelsdaten, die deinen Rechner verlassen. Wähle die Version, die zu deinem Trading passt."
     },
     "nav": {
       "home": "Zur Startseite",
@@ -1787,59 +1786,60 @@
         "price": "$0",
         "seats": "1",
         "seatsLabel": "Konto",
-        "entries": "5",
+        "entries": "20",
         "entriesLabel": "Trade-Einträge",
         "inclusionLabel": null,
-        "description": "Teste die echte App mit Beispieldaten — ein Konto und fünf eigene Trades. Keine Anmeldung, keine Verpflichtung.",
+        "description": "21 Tage lang alle Professional-Funktionen mit deinen eigenen Daten testen. Keine Anmeldung, keine Zahlungsdaten.",
         "features": [
-          "Alle Screens mit Beispieldaten ansehen",
-          "Bis zu 5 eigene Trades eintragen",
-          "Grundlegende Analytics-Übersicht",
-          "Läuft komplett offline"
+          "Alle Professional-Funktionen für 21 Tage",
+          "1 Konto und 20 Trades",
+          "1 Backtest-Session mit 20 Trades",
+          "3 Setups, 10 Screenshots, 2 Reports",
+          "Zum Start ist Internet nötig"
         ],
         "cta": "Demo testen"
       },
       "light": {
         "name": "Lite",
-        "price": "$49",
+        "price": "$19",
         "priceNote": "einmalig",
-        "seats": "6",
-        "seatsLabel": "persönliche Konten",
+        "seats": "3",
+        "seatsLabel": "aktive Konten",
         "entries": "Unbegrenzt",
         "entriesLabel": "Trade-Einträge",
         "inclusionLabel": null,
         "description": "Für sauberes Journaling mit wichtigen Analysen und solider Trade-Dokumentation.",
         "features": [
           "Unbegrenzte Trade-Einträge",
-          "Screenshot-Journaling",
-          "Tags, Setups & Filter",
+          "Funded-, Challenge- & persönliche Konten",
+          "Regel-Tracking & Alerts",
+          "3 Backtest-Sessions",
+          "6 Setups und 10 Tags",
           "CSV- & FXReplay-Importe",
-          "Backtest-Sessions",
-          "Kernstatistiken & Analysen",
-          "Kalender- & Historienansicht",
+          "Kernstatistiken & Kalender",
           "Lifetime-Lizenz"
         ],
         "cta": "Lite kaufen"
       },
       "professional": {
         "name": "Professional",
-        "price": "$89",
+        "price": "$29",
         "priceNote": "einmalig",
         "seats": "Unbegrenzt",
-        "seatsLabel": "Konten (inkl. Prop)",
+        "seatsLabel": "Konten",
         "entries": "Unbegrenzt",
         "entriesLabel": "Trade-Einträge",
         "inclusionLabel": "LITE +",
-        "description": "Für ernsthafte Trader, die Prozess optimieren, Prop-Accounts verwalten und Performance im Detail tracken.",
+        "description": "Für Trader mit mehr als drei Konten, die Importe automatisieren und ihre Performance im Detail auswerten wollen.",
         "features": [
           "Alles aus Lite",
-          "Prop-Account-Verwaltung",
-          "Challenge-Fortschritt",
+          "Unbegrenzt Konten, Backtests, Setups & Tags",
           "Broker-Sync per Klick: MT5, ProjectX, Capital.com, OANDA",
           "HTML-Performance-Reports",
-          "Erweiterte Strategie-Analysen",
-          "Konsistenz-Metriken",
-          "Regel-Tracking & Alerts"
+          "Erweiterte Analysen & Kelly-Sizing",
+          "Fehler- & Stimmungsanalyse",
+          "Deep Chart",
+          "Automatische Backups"
         ],
         "cta": "Professional kaufen"
       }
@@ -1861,7 +1861,7 @@
     "comparison": {
       "kicker": "Pläne im Überblick",
       "headline": "Funktionsvergleich",
-      "description": "Sieh genau, was in jedem Plan enthalten ist. Alle Versionen laufen offline, kein Account erforderlich.",
+      "description": "Sieh genau, was in jedem Plan enthalten ist. Deine Daten bleiben in jeder Edition lokal, ohne Katsumii-Konto.",
       "feature": "Funktion",
       "groups": [
         {
@@ -1869,13 +1869,13 @@
           "rows": [
             {
               "label": "Trade-Einträge",
-              "demo": "max. 5",
+              "demo": "20",
               "light": "Unbegrenzt",
               "pro": "Unbegrenzt"
             },
             {
               "label": "Screenshot-Anhänge",
-              "demo": true,
+              "demo": "max. 10",
               "light": true,
               "pro": true
             },
@@ -1886,14 +1886,20 @@
               "pro": true
             },
             {
-              "label": "Eigene Tags & Setups",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "label": "Setups",
+              "demo": "3",
+              "light": "6",
+              "pro": "Unbegrenzt"
+            },
+            {
+              "label": "Tags",
+              "demo": "Unbegrenzt",
+              "light": "10",
+              "pro": "Unbegrenzt"
             },
             {
               "label": "Trade-Vorlagen",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             }
@@ -1903,27 +1909,21 @@
           "category": "Konten",
           "rows": [
             {
-              "label": "Persönliche Konten",
+              "label": "Konten (Funded, Challenge, persönlich)",
               "demo": "1",
-              "light": "max. 6",
-              "pro": "Unbegrenzt"
-            },
-            {
-              "label": "Prop-Firm-Konten",
-              "demo": false,
-              "light": false,
+              "light": "3",
               "pro": "Unbegrenzt"
             },
             {
               "label": "Challenge-Fortschritt",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             },
             {
               "label": "Regel-Guardrails & Alerts",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             }
           ]
@@ -1933,19 +1933,19 @@
           "rows": [
             {
               "label": "Backtest-Sessions",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "demo": "1",
+              "light": "3",
+              "pro": "Unbegrenzt"
             },
             {
               "label": "CSV- & FXReplay-Importe",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "Broker-Sync per Klick (MT5, ProjectX, Capital.com, OANDA)",
-              "demo": false,
+              "demo": true,
               "light": false,
               "pro": true
             }
@@ -1962,37 +1962,49 @@
             },
             {
               "label": "Kalender- & Historienansicht",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "Setup-Performance-Aufschlüsselung",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "Session- & Wochentag-Analyse",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
-              "label": "Konsistenz-Metriken",
-              "demo": false,
+              "label": "Effektives vs. geplantes RRR",
+              "demo": true,
+              "light": true,
+              "pro": true
+            },
+            {
+              "label": "Rolling Edge, Konsistenz-Metriken & Kelly-Sizing",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
-              "label": "Effektives vs. geplantes RRR",
-              "demo": false,
+              "label": "Fehler- & Stimmungsanalyse",
+              "demo": true,
+              "light": false,
+              "pro": true
+            },
+            {
+              "label": "Deep Chart",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
               "label": "HTML-Performance-Reports",
-              "demo": false,
+              "demo": "max. 2",
               "light": false,
               "pro": true
             }
@@ -2002,7 +2014,7 @@
           "category": "Allgemein",
           "rows": [
             {
-              "label": "100% Offline",
+              "label": "Journal-Daten lokal gespeichert",
               "demo": true,
               "light": true,
               "pro": true
@@ -2020,9 +2032,15 @@
               "pro": true
             },
             {
-              "label": "Datensicherung & Wiederherstellung",
-              "demo": false,
+              "label": "Backup von Hand exportieren & importieren",
+              "demo": true,
               "light": true,
+              "pro": true
+            },
+            {
+              "label": "Automatische Backups",
+              "demo": true,
+              "light": false,
               "pro": true
             }
           ]
@@ -2048,11 +2066,11 @@
       "steps": [
         {
           "title": "Installer holen",
-          "copy": "Der Checkout läuft über Lemon Squeezy. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel — dieselbe Mail verlinkt auch dein Lemon-Squeezy-Kundenportal, wo der Download verfügbar bleibt. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine signierte {exe}; macOS kommt als signierte {dmg}."
+          "copy": "Der Checkout läuft über Lemon Squeezy. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel — dieselbe Mail verlinkt auch dein Lemon-Squeezy-Kundenportal, wo der Download verfügbar bleibt. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine signierte {exe}; eine macOS-Version folgt später."
         },
         {
           "title": "Installieren & freischalten",
-          "copy": "Führ den Installer aus — unter Windows ohne Administratorrechte, unter macOS das übliche Ziehen in den Programme-Ordner. Beim ersten Start fügst du deinen Lizenzschlüssel einmal ein. Alles danach ist lokal."
+          "copy": "Führ den Installer aus — ohne Administratorrechte. Beim ersten Start fügst du deinen Lizenzschlüssel einmal ein. Dein Journal bleibt auf deinem Rechner; die Lizenz wird etwa alle drei Tage online geprüft."
         },
         {
           "title": "Losschreiben",
@@ -2066,8 +2084,8 @@
     "everyLicense": [
       "Eine lokale Datei auf deiner Platte",
       "Kein Katsumii-Konto",
-      "Funktioniert offline",
-      "Windows & macOS"
+      "Bis zu 7 Tage am Stück offline",
+      "Windows (macOS später)"
     ]
   },
   "faq": {
@@ -2097,22 +2115,22 @@
       {
         "category": "Erste Schritte",
         "question": "Kann ich Katsumii vor dem Kauf testen?",
-        "answer": "Ja. Die kostenlose Demo startet die echte Anwendung mit Beispieldaten, sodass du jeden Screen öffnen und dir ein Bild machen kannst. Bis zu fünf eigene Trades in einem Konto kannst du selbst eintragen. Ohne Anmeldung und ohne Zahlungsdaten."
+        "answer": "Ja. Die kostenlose Demo ist 21 Tage lang die echte Anwendung mit allen Professional-Funktionen und deinen eigenen Daten: ein Konto mit bis zu 20 Trades, dazu eine Backtest-Session mit 20 Trades. Zum Starten braucht sie eine Internetverbindung. Ohne Anmeldung und ohne Zahlungsdaten, und deine Daten bleiben erhalten, wenn du eine bezahlte Edition aktivierst."
       },
       {
         "category": "Erste Schritte",
         "question": "Welche Betriebssysteme werden unterstützt?",
-        "answer": "Katsumii unterstützt Windows 10 oder neuer und macOS 12 Monterey oder neuer. Windows 11 wird empfohlen, außerdem werden Intel/AMD 64-bit und Apple Silicon unterstützt."
+        "answer": "Katsumii läuft unter Windows 10 oder neuer (64-bit), Windows 11 wird empfohlen."
       },
       {
         "category": "Erste Schritte",
-        "question": "Gibt es unter macOS Einschränkungen?",
-        "answer": "Nur eine: Der MetaTrader-5-Sync braucht ein laufendes MT5-Terminal und damit Windows. Alles andere — manuelle und CSV-Importe, die übrigen Broker-Verbindungen, Auswertungen, Reports und Backups — funktioniert unter macOS identisch. API-Zugänge können kostenpflichtig sein, hängen von deinem Broker ab und brauchen einen passenden API-Key."
+        "question": "Gibt es eine macOS-Version?",
+        "answer": "Noch nicht. Eine macOS-Version ist für später geplant, einen Termin gibt es noch nicht."
       },
       {
         "category": "Lizenz",
         "question": "Ist Katsumii ein Abo oder ein Einmalkauf?",
-        "answer": "Ein Einmalkauf. Du kaufst die Lizenz einmal und nutzt die App weiter lokal — keine monatlichen Gebühren, und nichts läuft ab. Es gibt drei Editionen: eine kostenlose Demo, Lite und Professional."
+        "answer": "Ein Einmalkauf. Du kaufst die Lizenz einmal und nutzt die App weiter lokal — keine monatlichen Gebühren, und die bezahlte Lizenz läuft nicht ab. Es gibt drei Editionen: eine kostenlose 21-Tage-Demo, Lite und Professional."
       },
       {
         "category": "Lizenz",
@@ -2162,17 +2180,17 @@
       {
         "category": "Daten & Datenschutz",
         "question": "Braucht Katsumii eine Internetverbindung?",
-        "answer": "Nicht für das Kern-Journal. Journal, Accounts, Trades und Reports sind vollständig lokale Features, und deine Kerndaten sind offline verfügbar. Internet wird für Produktaktivierung, Updates, API-Sync und Integrationen benötigt."
+        "answer": "Nicht fürs tägliche Journaling: Konten, Trades, Journal und Analysen liegen auf deinem Rechner. Internet brauchst du, um die Demo zu starten oder eine Lizenz zu aktivieren, für Updates und für den Broker-Sync. Eine bezahlte Lizenz wird etwa alle drei Tage online geprüft; nach 7 Tagen ohne erfolgreiche Prüfung sperrt Katsumii, bis wieder eine Verbindung möglich ist. Deine Daten bleiben erhalten und lassen sich weiterhin exportieren."
       },
       {
         "category": "Daten & Datenschutz",
         "question": "Werden Backups unterstützt?",
-        "answer": "Ja. Die kostenpflichtigen Editionen schreiben automatische Backups nach dem Zeitplan, den du wählst — wöchentlich, monatlich oder beides —, in einen Ordner deiner Wahl, behalten so viele Kopien wie eingestellt und stellen das letzte Backup per Klick wieder her. Backups lassen sich außerdem von Hand exportieren und importieren."
+        "answer": "Ja. In jeder Edition kannst du Backups von Hand exportieren und importieren. Professional und die Demo schreiben zusätzlich automatische Backups nach dem Zeitplan, den du wählst — wöchentlich, monatlich oder beides —, in einen Ordner deiner Wahl, behalten so viele Kopien wie eingestellt und stellen das letzte Backup per Klick wieder her."
       },
       {
         "category": "Daten & Datenschutz",
         "question": "Was passiert, wenn ich meine Daten verliere?",
-        "answer": "Stelle das letzte Backup direkt in der App wieder her oder kopiere einen Snapshot zurück an den Ort der Datenbank — Katsumii übernimmt sie beim nächsten Start. Weil alles in einer einzigen SQLite-Datei liegt, ist eine Kopie auf einem zweiten Datenträger bereits ein vollständiges Sicherheitsnetz."
+        "answer": "Importiere ein Backup in der App oder kopiere einen Snapshot dorthin zurück, wo die Datenbank hingehört — Katsumii übernimmt ihn beim nächsten Start. Weil alles in einer SQLite-Datei liegt, ist schon eine Kopie auf einem zweiten Laufwerk ein vollständiges Sicherheitsnetz."
       }
     ],
     "brandSubtitle": "FAQ",
@@ -2240,6 +2258,8 @@
       "privacy": "Datenschutz - Katsumii",
       "terms": "AGB - Katsumii",
       "security": "Sicherheit - Katsumii",
+      "changelog": "Changelog - Katsumii",
+      "download": "Download - Katsumii",
       "welcome": "Willkommen - Katsumii",
       "bugreport": "Fehler melden - Katsumii",
       "sandbox": "Sandbox - Katsumii",
@@ -2266,6 +2286,8 @@
       "privacy": "Erfahre, wie katsumii.com und die Katsumii Desktop-App Datenschutz, lokale Daten, Analytics, E-Mails und Nutzerrechte behandeln.",
       "terms": "Lies die Bedingungen für Kauf, Download, Lizenzierung und Nutzung von Katsumii.",
       "security": "Wie du eine Sicherheitslücke in Katsumii meldest und was danach passiert.",
+      "changelog": "Versionshinweise zur Katsumii-Desktop-App, die neueste Version zuerst.",
+      "download": "Das Katsumii Trading-Journal für Windows ist bald verfügbar. Systemanforderungen und Hinweise zu Updates.",
       "welcome": "Eine geführte Einführung in Katsumii und die ersten Schritte, um dein Trading-Journal sinnvoll zu nutzen.",
       "bugreport": "Melde einen Katsumii-Fehler und teile Reproduktionsschritte, damit wir das Problem untersuchen können.",
       "sandbox": "Arbeitsstand der kommenden Katsumii-Entwicklerseite.",
@@ -2614,7 +2636,8 @@
           "Deine Trading-Daten (Trades, Journaleinträge, Screenshots, Einstellungen) bleiben ausschließlich lokal auf deinem Gerät. Es gibt kein Cloud-Konto, und wir haben keinen Zugriff darauf.",
           "Die Website setzt keine Cookies und verwendet kein Werbe-Tracking.",
           "Wir verkaufen keine personenbezogenen Daten und geben sie nicht zu Werbezwecken weiter.",
-          "Personenbezogene Daten werden nur so verarbeitet, wie in dieser Erklärung beschrieben."
+          "Personenbezogene Daten werden nur so verarbeitet, wie in dieser Erklärung beschrieben.",
+          "Die App verbindet sich mit dem Internet nur für die Demo und deine Lizenz sowie, wenn du sie einschaltest oder einrichtest, für die Update-Prüfung, Wechselkurse und Broker-Anbindungen."
         ]
       },
       {
@@ -2674,39 +2697,48 @@
       {
         "title": "9. Katsumii-App: Lizenzaktivierung und Update-Prüfung",
         "paragraphs": [
-          "Lizenzaktivierung: Beim Aktivieren der App wird dein Lizenzschlüssel online gegen die Lizenz-API von Lemon Squeezy geprüft. Dabei werden der Lizenzschlüssel, der Aktivierungsstatus, eine Instanz-Kennung sowie technische Verbindungsdaten (IP-Adresse, Zeitpunkt) verarbeitet. Zweck ist die Verwaltung deiner Lizenz und der Schutz vor missbräuchlicher Nutzung. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. f DSGVO (Missbrauchsschutz).",
-          "Update-Prüfung: Die App kann prüfen, ob eine neue Version verfügbar ist. Dabei werden die installierte Versionsnummer und technische Verbindungsdaten (IP-Adresse, Zeitpunkt) an den Update-Server übermittelt. Es werden keine Nutzungs- oder Trading-Daten übertragen und keine Profile gebildet. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren, aktuellen Produkt).",
-          "Darüber hinaus sendet die App keine Telemetrie-, Nutzungs- oder Absturzdaten an uns oder Dritte."
+          "Lizenzaktivierung und Demo: Wenn du die Demo startest, eine Lizenz aktivierst oder deaktivierst oder die App sie erneut prüft, kontaktiert die App das Katsumii-Lizenzgateway unter license.katsumii.com. Bei Lite und Professional wird drei Tage nach der letzten erfolgreichen Prüfung eine neue fällig, während du die App nutzt; ist das Gateway nicht erreichbar, wird höchstens einmal am Tag erneut versucht. Das Gateway führt die Lizenzaktion bei Lemon Squeezy aus und gibt eine signierte, an dein Gerät gebundene Lizenzbestätigung zurück.",
+          "Dabei werden der Lizenzschlüssel (nicht bei der Demo), der Aktivierungsstatus, eine Kennung und ein Name deiner Installation, eine pseudonyme Gerätekennung, die die App aus einer Rechnerkennung deines Betriebssystems und dem Installationsordner ableitet, sowie technische Verbindungsdaten (IP-Adresse, Zeitpunkt) verarbeitet. Die Gerätekennung bindet die Lizenz an dein Gerät und stellt sicher, dass die Demo pro Gerät nur einmal vergeben wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. f DSGVO (Missbrauchsschutz). Trading-Daten, Journalinhalte oder Screenshots werden nicht übertragen. Eine bezahlte Lizenz bleibt nach der letzten erfolgreichen Prüfung bis zu sieben Tage offline nutzbar; die Demo endet nach 21 Tagen.",
+          "Update-Prüfung: Die App kann prüfen, ob eine neuere Version verfügbar ist. Die Prüfung ist standardmäßig ausgeschaltet und läuft nur, wenn du sie selbst auslöst oder die automatische Prüfung aktivierst. Dabei wird eine statische Datei von www.katsumii.com abgerufen; deine installierte Version wird nicht übertragen, der Vergleich findet auf deinem Gerät statt. Der Server erhält nur technische Verbindungsdaten (IP-Adresse, Zeitpunkt, die allgemeine Kennung „Katsumii-Desktop“). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO für eine von dir ausgelöste Prüfung und deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) für die automatische Prüfung, die du jederzeit abschalten kannst.",
+          "Über die in diesem und im folgenden Abschnitt beschriebenen Funktionen hinaus sendet die App keine Telemetrie-, Nutzungs- oder Absturzdaten an uns oder Dritte."
         ]
       },
       {
-        "title": "10. Kontaktaufnahme per E-Mail",
+        "title": "10. Katsumii-App: Wechselkurse und Broker-Anbindungen",
+        "paragraphs": [
+          "Wechselkurse: Der Währungsrechner kontaktiert api.frankfurter.dev erst, nachdem du Live-Kurse aktiviert hast. Übertragen werden die gewählte Basiswährung und technische Verbindungsdaten (IP-Adresse, Zeitpunkt), aber keine Beträge, Trades oder Kontodaten. Du kannst Live-Kurse jederzeit abschalten. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO).",
+          "Broker- und Plattform-Anbindungen: Nur wenn du eine einrichtest und nutzt, verbindet sich die App direkt mit dem von dir gewählten Anbieter (Capital.com, OANDA, ProjectX, Bybit, Binance oder Coinbase), um deine eigenen Konto- und Handelsdaten abzurufen. MetaTrader 5 und NinjaTrader werden lokal auf deinem Rechner ausgelesen; Katsumii öffnet dafür keine Internetverbindung. Deine Zugangsdaten werden im Anmeldedatenspeicher deines Betriebssystems abgelegt, nicht in der Datenbank der App.",
+          "Weder Zugangsdaten noch abgerufene Daten werden an uns übertragen. Der jeweilige Anbieter ist für die von ihm verarbeiteten Daten eigenständig verantwortlich; es gilt seine Datenschutzerklärung."
+        ]
+      },
+      {
+        "title": "11. Kontaktaufnahme per E-Mail",
         "paragraphs": [
           "Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine E-Mail-Adresse, die von dir mitgeteilten Inhalte und ggf. deinen Namen ausschließlich zur Bearbeitung deiner Anfrage. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, sofern deine Anfrage mit einem Vertrag oder dessen Anbahnung zusammenhängt, im Übrigen Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an der Beantwortung von Anfragen).",
           "Wir geben diese Daten nicht ohne deine Einwilligung weiter und löschen sie, sobald die Anfrage abschließend bearbeitet ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen."
         ]
       },
       {
-        "title": "11. Empfänger und Auftragsverarbeiter",
+        "title": "12. Empfänger und Auftragsverarbeiter",
         "paragraphs": [
-          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Lemon Squeezy handelt als eigenständiger Verantwortlicher.",
+          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting der Website und der Update-Datei) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Lemon Squeezy handelt als eigenständiger Verantwortlicher, und unser Lizenzgateway gibt dorthin nur die für deine Lizenz nötigen Daten weiter. Nutzt du Wechselkurse oder eine Broker-Anbindung, kontaktiert dein Gerät den jeweiligen Anbieter direkt.",
           "Eine darüber hinausgehende Weitergabe personenbezogener Daten findet nicht statt, es sei denn, wir sind gesetzlich dazu verpflichtet (z. B. gegenüber Behörden) oder sie ist zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich."
         ]
       },
       {
-        "title": "12. Datenübermittlung in Drittländer",
+        "title": "13. Datenübermittlung in Drittländer",
         "paragraphs": [
           "Einige der genannten Dienstleister haben ihren Sitz in den USA. Soweit personenbezogene Daten in die USA oder andere Drittländer übermittelt werden, stützen wir dies auf einen Angemessenheitsbeschluss der EU-Kommission — insbesondere das EU-U.S. Data Privacy Framework bei zertifizierten Anbietern wie GitHub — oder auf die EU-Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO, ergänzt um zusätzliche Schutzmaßnahmen, wo erforderlich."
         ]
       },
       {
-        "title": "13. Speicherdauer",
+        "title": "14. Speicherdauer",
         "paragraphs": [
           "Wir verarbeiten personenbezogene Daten nur so lange, wie es für die genannten Zwecke erforderlich ist oder gesetzliche Aufbewahrungspflichten bestehen (in Deutschland z. B. sechs bzw. zehn Jahre für handels- und steuerrechtlich relevante Unterlagen). Danach werden die Daten gelöscht oder anonymisiert."
         ]
       },
       {
-        "title": "14. Deine Rechte nach der DSGVO",
+        "title": "15. Deine Rechte nach der DSGVO",
         "paragraphs": [
           "Als betroffene Person stehen dir nach der DSGVO folgende Rechte zu:"
         ],
@@ -2724,37 +2756,37 @@
         ]
       },
       {
-        "title": "15. Widerspruchsrecht (Art. 21 DSGVO)",
+        "title": "16. Widerspruchsrecht (Art. 21 DSGVO)",
         "paragraphs": [
           "Du hast das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit gegen die Verarbeitung dich betreffender personenbezogener Daten, die auf Grundlage von Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse) erfolgt, Widerspruch einzulegen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe für die Verarbeitung nachweisen, die deine Interessen, Rechte und Freiheiten überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen."
         ]
       },
       {
-        "title": "16. Hinweise für Nutzer in den USA",
+        "title": "17. Hinweise für Nutzer in den USA",
         "paragraphs": [
           "Für Nutzer in den USA, insbesondere in Kalifornien (CCPA/CPRA) und anderen Bundesstaaten mit Datenschutzgesetzen, gilt ergänzend:",
           "Wir verkaufen keine personenbezogenen Daten und geben sie nicht für kontextübergreifende verhaltensbasierte Werbung weiter (kein Sale und kein Sharing im Sinne des CCPA/CPRA). Wir nutzen keine sensiblen personenbezogenen Daten und treffen keine automatisierten Entscheidungen mit Rechtswirkung.",
-          "Verarbeitete Kategorien: Identifikatoren (Name, E-Mail-Adresse), kommerzielle Informationen (Kaufhistorie über Lemon Squeezy) und Internet-Aktivität (ausschließlich aggregierte, anonymisierte Website-Statistiken). Quellen sind deine eigenen Angaben und der automatische Websitebesuch; Zwecke und Empfänger sind in dieser Erklärung beschrieben.",
+          "Verarbeitete Kategorien: Identifikatoren (Name, E-Mail-Adresse, Gerätekennung, IP-Adresse bei Lizenzprüfungen), kommerzielle Informationen (Kauf- und Lizenzdaten über Lemon Squeezy) und Internet-Aktivität (ausschließlich aggregierte, anonymisierte Website-Statistiken). Quellen sind deine eigenen Angaben, die Lizenzprüfungen der App und der automatische Websitebesuch; Zwecke und Empfänger sind in dieser Erklärung beschrieben.",
           "Je nach Bundesstaat hast du das Recht auf Auskunft, Löschung und Korrektur deiner Daten sowie auf diskriminierungsfreie Behandlung bei Ausübung dieser Rechte. Wir beantworten entsprechende Anfragen an info@katsumii.com auch dann, wenn die gesetzlichen Schwellenwerte auf uns nicht anwendbar sein sollten.",
           "Da wir keine Daten verkaufen oder teilen und kein Tracking einsetzen, führen Browser-Signale wie Global Privacy Control oder Do Not Track zu keiner abweichenden Verarbeitung — die damit verbundenen Opt-outs sind bei uns bereits der Standard."
         ]
       },
       {
-        "title": "17. Minderjährige",
+        "title": "18. Minderjährige",
         "paragraphs": [
-          "Unsere Website und die App richten sich nicht an Kinder unter 16 Jahren. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Solltest du Kenntnis davon erhalten, dass uns ein Kind personenbezogene Daten übermittelt hat, kontaktiere uns bitte unter info@katsumii.com — wir löschen die Daten umgehend."
+          "Unsere Website und die App richten sich nicht an Kinder, und die Nutzung der App setzt ein Mindestalter von 18 Jahren voraus. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Solltest du Kenntnis davon erhalten, dass uns ein Kind personenbezogene Daten übermittelt hat, kontaktiere uns bitte unter info@katsumii.com — wir löschen die Daten umgehend."
         ]
       },
       {
-        "title": "18. Datensicherheit",
+        "title": "19. Datensicherheit",
         "paragraphs": [
-          "Die Website wird ausschließlich über eine verschlüsselte TLS-Verbindung (HTTPS) ausgeliefert. Schriftarten sind lokal eingebunden; beim Besuch der Website wird keine Verbindung zu Google-Servern aufgebaut. Durch die lokalen Offline-Architektur der App verbleiben deine Trading-Daten auf deinem Gerät und sind keinem serverseitigen Zugriffsrisiko durch uns ausgesetzt."
+          "Die Website wird ausschließlich über eine verschlüsselte TLS-Verbindung (HTTPS) ausgeliefert. Schriftarten sind lokal eingebunden; beim Besuch der Website wird keine Verbindung zu Google-Servern aufgebaut. Durch die lokale Offline-Architektur der App verbleiben deine Trading-Daten auf deinem Gerät und sind keinem serverseitigen Zugriffsrisiko durch uns ausgesetzt."
         ]
       },
       {
-        "title": "19. Änderungen dieser Datenschutzerklärung",
+        "title": "20. Änderungen dieser Datenschutzerklärung",
         "paragraphs": [
-          "Stand dieser Datenschutzerklärung: 3. Juli 2026. Wir passen diese Erklärung an, wenn sich unsere Dienste, die eingesetzten Anbieter oder die Rechtslage ändern. Die jeweils aktuelle Fassung ist unter katsumii.com/privacy abrufbar."
+          "Stand dieser Datenschutzerklärung: 14. Dezember 2026. Wir passen diese Erklärung an, wenn sich unsere Dienste, die eingesetzten Anbieter oder die Rechtslage ändern. Die jeweils aktuelle Fassung ist unter katsumii.com/privacy abrufbar."
         ]
       }
     ]
@@ -2785,6 +2817,46 @@
         "body": "Frederik Morbe (Anschrift wie oben) gemäß § 18 Abs. 2 MStV."
       }
     ]
+  },
+  "downloadPage": {
+    "hero": {
+      "label": "Download",
+      "title": "Bald verfügbar",
+      "description": "Katsumii für Windows steht noch nicht zum Herunterladen bereit."
+    },
+    "sections": [
+      {
+        "title": "1. Aktueller Stand",
+        "paragraphs": [
+          "Wir arbeiten noch am Installer. Sobald er fertig ist, findest du ihn auf dieser Seite."
+        ]
+      },
+      {
+        "title": "2. Systemanforderungen",
+        "paragraphs": [],
+        "list": [
+          "Windows 10 oder 11, 64-bit",
+          "8 GB RAM",
+          "1 GB freier Speicher",
+          "Display ab 1440 x 900",
+          "Internetverbindung für Produktaktivierung, Updates, API-Sync und Integrationen"
+        ]
+      },
+      {
+        "title": "3. Du nutzt schon eine Beta?",
+        "paragraphs": [
+          "Katsumii installiert nichts von selbst. Was sich in jeder Version geändert hat, steht unter katsumii.com/changelog.",
+          "Fragen? Schreib an info@katsumii.com."
+        ]
+      }
+    ]
+  },
+  "changelogPage": {
+    "hero": {
+      "label": "Versionshinweise",
+      "title": "Changelog",
+      "description": "Was sich in der Katsumii-Desktop-App geändert hat, die neueste Version zuerst. Die Einträge sind auf Englisch."
+    }
   },
   "securityPage": {
     "hero": {

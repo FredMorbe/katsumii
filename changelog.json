@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.26.0",
+    "date": "2026-12-14",
+    "title": "New prices, download and changelog pages, updated privacy policy",
+    "changes": [
+      "Lite is now $19 and Professional $29, one-time and including tax",
+      "Pricing, FAQ, comparison table and landing page now match the app's editions: 21-day demo, Lite with three active accounts including funded and challenge, automatic backups in Professional",
+      "The site now states that paid licences are checked online about every three days and lock after seven days without a successful check",
+      "Windows is the supported platform; a macOS version is announced for later",
+      "New /download and /changelog pages, and /support now leads to the contact page",
+      "Privacy policy: licensing gateway and device identifier, exchange rates, broker integrations and a minimum age of 18"
+    ]
+  },
+  {
     "version": "0.25.0",
     "date": "2026-11-23",
     "title": "Cubamii has moved to yunamii.com",

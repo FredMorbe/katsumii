@@ -1,0 +1,74 @@
+[
+  {
+    "version": "v1.0.6-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "The logo now renders from a sharper master file — crisper edges in the sidebar mark, the app icon, the taskbar icon and the installer, same design as before"
+    ]
+  },
+  {
+    "version": "v1.0.5-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "Refreshed app icon, logo and installer artwork so Katsumii looks the same sharp way in the taskbar, the installer and the splash screen",
+      "The watermark at the bottom of the sidebar is now visible instead of almost invisible, at every sidebar width"
+    ]
+  },
+  {
+    "version": "v1.0.4-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "Correcting an account balance no longer drags the maximum loss line with it: the limit stays where your firm's rule puts it, so a loss that already broke the limit is reported instead of hidden behind a buffer that does not exist",
+      "A trailing maximum loss now stops at the level your firm locks it at, even when the account was already above that level when you added it, and a lock you enter after syncing the distance takes effect instead of being ignored",
+      "Clearing an MLL correction no longer erases a real breach — a challenge that failed by your journal stays failed, while a deliberate correction can still repair a limit that only broke because trades were missing",
+      "Profit goal now shows the same target on the account card, the account list and Today: after the first payout all three follow your account's own cycle rule instead of asking for the first target again",
+      "The account detail no longer shows \"Available: 0\" for accounts with a cycle-profit multiplier, and the dashboard payout ratio hides itself while a period filter is active instead of mixing filtered and unfiltered amounts",
+      "Recording a back-dated payout keeps the winning-days correction of the running cycle, and deleting an account now removes its payouts with it",
+      "License checks run once per request instead of five times and no longer rewrite the license file on every call, and an unreachable licensing service no longer freezes the app while the request times out",
+      "Activating a license while Katsumii is checking in can no longer strand the app on a locked state, and activating on a new machine releases the previous activation so the activation limit stops filling up",
+      "A network timeout or a rejected request during activation now says what happened instead of claiming your key is invalid, and hard reset and deactivation still work if the local integrity secret was lost",
+      "The global daily max loss bar now counts the trading day exactly like the account cards do (firm session and close time), and it only follows the account filter instead of shrinking with a setup or session filter",
+      "A negative personal goal is rejected with a clear message instead of being stored and silently ignored, and personal accounts created in the setup use the same static loss limit as the account manager",
+      "The setup review labels the daily max loss correctly instead of calling it MLL, and Today's personal cards no longer show an empty \"Daily Goal\" placeholder",
+      "Logo, wordmark and ember dot now come from one shared brand element, so lock screen, top bar and setup show the mark at the same proportions; the version label left the top bar",
+      "Unconnected API providers grey out only their logo instead of the whole card, the filter bar keeps its filters and its controls on separate rows when space runs short, and the quick-entry button is labelled"
+    ]
+  },
+  {
+    "version": "v1.0.3-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "The setup now pre-fills currency, language, date and time format from your system region, so the preferences step only has to be corrected instead of filled in",
+      "Steps in the setup that are longer than the window now say so: a fade and a \"Scroll for more\" button appear, so a step whose first card ends at the edge no longer looks finished while required fields sit below",
+      "The full third-party license texts now open inside Settings instead of in a browser tab, and they also ship as THIRD-PARTY-NOTICES.txt next to Katsumii.exe",
+      "The license notices now cover the Electron runtime, the bundled Python runtime and every font Katsumii ships, including split license and NOTICE files; the desktop build fails if a shipped component is missing from them",
+      "The Windows setup and uninstaller now use the Katsumii typefaces instead of system fonts, and their small labels shrink to fit rather than wrapping in longer languages",
+      "The setup no longer creates a second copy of a strategy or tag that already exists, and an account created shortly after midnight is dated to your local day instead of the day before",
+      "The setup now asks for a starting balance in every account mode, so a blank field can no longer travel as 0",
+      "The setup review now shows your accent colours as actual colour dots, and an account you left half-filled is no longer listed as if it would be created",
+      "The tour matches what is on screen: it describes one mode instead of four when only one tab is visible, and its Skip button and card no longer break in German",
+      "The privacy policy now names Bybit, Binance, Coinbase and NinjaTrader and explains how the local ones work (v1.3)"
+    ]
+  },
+  {
+    "version": "v1.0.2-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "If the last step of the setup fails — a backend that is not ready, a rejected account — pressing Finish again now continues where it stopped. It used to start over and create your first account, your strategies, your tags and your assets a second time",
+      "The question whether Katsumii may check for updates is no longer tied to automatic backups: every edition is asked during setup. Backups on a schedule stay part of Lite and Pro, and manual export stays available everywhere",
+      "Uninstalling with \"delete my data\" now also removes the licence entries Katsumii kept in the Windows credential vault. They used to survive the uninstall, so a later reinstall could find a reference whose data was long gone"
+    ]
+  },
+  {
+    "version": "v1.0.1-beta",
+    "date": "Sep 2026",
+    "changes": [
+      "The setup now asks which mode your first account belongs to — Funded, Challenge or Personal — instead of quietly filing it under whichever mode you picked first. The form follows that choice: a challenge asks for its minimum trading days, a funded account for its payout rules, and a personal account for its own target and drawdown",
+      "Everything the Account Manager asks for is now within reach during setup, folded into an Advanced section that stays closed until you open it: company and platform, account ID and colour, drawdown type, daily loss limit and its consequence, lot and leverage caps, consistency, fees and billing date, payout split and copy group",
+      "Creating your first challenge account during setup could end the wizard with a failure instead of an account: it was sent with a drawdown rule the app does not know, and without the target and max loss a challenge requires. Those fields are now marked while you fill them in, and skipping the step no longer tries to create a half-filled account",
+      "The setup step that keeps your journal safe is called Backup & updates, and the update check sits under its own heading instead of reading like one more backup option. The final summary lists it as a line of its own and names the mode your first account will be created in",
+      "The setup step that asks how much you want to see fits on screen again instead of pushing its last hint below the fold",
+      "The window buttons in the title bar are full height and sit flush against each other, and the installer's welcome page carries its reading time in a badge instead of a separate block"
+    ]
+  }
+]

@@ -64,11 +64,13 @@ import { useI18n } from "vue-i18n"
 
 const props = defineProps({
   prefix: { type: String, required: true }, // locale namespace, e.g. "termsPage"
+  items: { type: Array, default: null }, // sections from outside the locale file (release notes)
 })
 
 const { locale, t, tm } = useI18n()
 
 const sections = computed(() => {
+  if (props.items) return props.items
   const raw = tm(`${props.prefix}.sections`)
   return Array.isArray(raw) ? raw : []
 })

@@ -99,7 +99,7 @@
         "clarity."
       ],
       "sub": "The market doesn't remember your trades. Katsumii does — every rule, every drawdown, every pattern, stored on your computer and nowhere else.",
-      "ownership": "Buy it once, from $49. Yours forever.",
+      "ownership": "Buy it once, from $19. Yours forever.",
       "ctaPrimary": "Download coming soon",
       "ctaSecondary": "See it in action",
       "scroll": "scroll"
@@ -296,15 +296,14 @@
   "sysreq": {
     "aria": "Compatibility",
     "eyebrow": "Compatibility",
-    "headline": "Runs on Windows and macOS.",
-    "sub": "Everything works identically on both platforms — except MetaTrader 5 sync, which needs Windows.",
+    "headline": "Runs on Windows. macOS follows later.",
+    "sub": "Katsumii is built for Windows first. A macOS version is planned; there is no date yet.",
     "runsOn": {
       "title": "Runs on",
       "items": [
         "Windows 10 or newer",
         "Windows 11 recommended",
-        "macOS 12 Monterey or newer",
-        "Intel/AMD 64-bit and Apple Silicon"
+        "Intel/AMD 64-bit"
       ]
     },
     "requirements": {
@@ -318,7 +317,7 @@
     },
     "integration": {
       "title": "Integration note",
-      "body": "MetaTrader 5 sync is currently Windows-only and requires a locally installed, running MT5 terminal. On macOS, Katsumii supports manual imports, analytics, reports, backups, and supported API integrations."
+      "body": "MetaTrader 5 sync requires a locally installed, running MT5 terminal."
     },
     "api": {
       "title": "API access",
@@ -1023,7 +1022,7 @@
       "eyebrow": "Tools & reports",
       "title": "The utilities you were already keeping in tabs.",
       "sub": "Every desk gets cluttered with the same six utilities — a position size calculator, an R:R visualizer, a timezone helper. Katsumii ships them inside the app, next to the data they act on, and turns any filter into a shareable offline report.",
-      "note": "On the paid licences, local backups run in the background on the schedule you set — restore your last known-good state with one click.",
+      "note": "With Professional, local backups run in the background on the schedule you set — restore your last known-good state with one click.",
       "items": [
         {
           "name": "R:R visualizer",
@@ -1309,12 +1308,12 @@
     "network": {
       "eyebrow": "What touches the network",
       "title": "Honest about the few things that go out.",
-      "sub": "\"Local-first\" is a claim worth spelling out. Here is every part of Katsumii that can reach the internet, and what it sends. Your trade history is not in this list — and each of these keeps working, or fails quietly, when you are offline.",
+      "sub": "\"Local-first\" is a claim worth spelling out. Here is every part of Katsumii that can reach the internet, and what it sends. Your trade history is not in this list. Offline, updates and sync simply wait; only the licence check has to succeed at least once every 7 days.",
       "rows": [
         {
           "name": "Licence check",
           "tag": "Occasional",
-          "copy": "Validates your licence key. Sends the key and nothing about your trades. Separate from where the journal is stored."
+          "copy": "Validates your licence about every three days. Sends the key and a device identifier, nothing about your trades. After 7 days without a successful check the app locks until it can connect."
         },
         {
           "name": "Update check",
@@ -1336,12 +1335,12 @@
     "backups": {
       "eyebrow": "Backups",
       "title": "Local does not mean fragile.",
-      "sub": "The honest trade-off of owning your data is that no one else is holding a copy. The paid licences close that gap for you: a background task writes snapshots beside your database on the schedule you choose, and you can export a full copy by hand whenever you want.",
+      "sub": "The honest trade-off of owning your data is that no one else is holding a copy. Professional closes that gap for you: a background task writes snapshots beside your database on the schedule you choose. Every edition can export a full copy by hand.",
       "note": "Snapshots protect against corruption and mistakes — not against a lost laptop. Keep one copy somewhere else; the file is small enough to fit anywhere.",
       "steps": [
         {
           "title": "Automatic snapshots",
-          "copy": "On the paid licences, a background task copies the database on your chosen schedule — weekly, monthly, or both — and keeps as many copies as you tell it to."
+          "copy": "With Professional, a background task copies the database on your chosen schedule — weekly, monthly, or both — and keeps as many copies as you tell it to."
         },
         {
           "title": "Export on demand",
@@ -1763,7 +1762,7 @@
       },
       {
         "title": "Works offline",
-        "text": "No cloud account required."
+        "text": "Paid licenses check online every few days and keep working offline for up to 7 days."
       },
       {
         "title": "Upgrade path",
@@ -1774,7 +1773,7 @@
       "label": "Pricing",
       "headlineA": "One-time payment.",
       "headlineB": "Yours forever.",
-      "description": "No subscriptions, no cloud account, no data leaving your machine. Pick the version that fits how you trade."
+      "description": "No subscriptions, no cloud account, no trade data leaving your machine. Pick the version that fits how you trade."
     },
     "nav": {
       "home": "Back Home",
@@ -1787,59 +1786,60 @@
         "price": "$0",
         "seats": "1",
         "seatsLabel": "account",
-        "entries": "5",
+        "entries": "20",
         "entriesLabel": "trade entries",
         "inclusionLabel": null,
-        "description": "Try the real app with sample data — one account and five trades of your own. No sign-up, no commitment.",
+        "description": "Try every Professional feature for 21 days with your own data. No sign-up and no payment details.",
         "features": [
-          "See every screen with sample data",
-          "Log up to 5 trades yourself",
-          "Basic analytics overview",
-          "Runs completely offline"
+          "All Professional features for 21 days",
+          "1 account and 20 trades",
+          "1 backtest session with 20 trades",
+          "3 setups, 10 screenshots, 2 reports",
+          "Internet needed to start the demo"
         ],
         "cta": "Try Free Demo"
       },
       "light": {
         "name": "Lite",
-        "price": "$49",
+        "price": "$19",
         "priceNote": "one-time",
-        "seats": "6",
-        "seatsLabel": "personal accounts",
+        "seats": "3",
+        "seatsLabel": "active accounts",
         "entries": "Unlimited",
         "entriesLabel": "trade entries",
         "inclusionLabel": null,
         "description": "For clean journaling with essential analytics and solid trade documentation.",
         "features": [
           "Unlimited trade entries",
-          "Screenshot journaling",
-          "Tags, setups & filters",
+          "Funded, challenge & personal accounts",
+          "Rule tracking & alerts",
+          "3 backtest sessions",
+          "6 setups and 10 tags",
           "CSV & FXReplay imports",
-          "Backtest sessions",
-          "Core statistics & analytics",
-          "Calendar & history view",
+          "Core statistics & calendar",
           "Lifetime license"
         ],
         "cta": "Buy Lite"
       },
       "professional": {
         "name": "Professional",
-        "price": "$89",
+        "price": "$29",
         "priceNote": "one-time",
         "seats": "Unlimited",
-        "seatsLabel": "accounts (incl. prop)",
+        "seatsLabel": "accounts",
         "entries": "Unlimited",
         "entriesLabel": "trade entries",
         "inclusionLabel": "LITE +",
-        "description": "For serious traders who optimize process, manage prop accounts, and track performance in depth.",
+        "description": "For traders with more than three accounts who want to automate imports and review performance in depth.",
         "features": [
           "Everything in Lite",
-          "Prop account management",
-          "Challenge progress tracking",
+          "Unlimited accounts, backtests, setups & tags",
           "One-click broker sync: MT5, ProjectX, Capital.com, OANDA",
           "HTML performance reports",
-          "Advanced strategy breakdowns",
-          "Consistency metrics",
-          "Rule tracking & alerts"
+          "Advanced analytics & Kelly sizing",
+          "Mistake & mood diagnostics",
+          "Deep Chart",
+          "Automatic backups"
         ],
         "cta": "Buy Professional"
       }
@@ -1861,7 +1861,7 @@
     "comparison": {
       "kicker": "Plans at a glance",
       "headline": "Feature comparison",
-      "description": "See exactly what's included in each plan. Every tier runs offline, no account required.",
+      "description": "See exactly what's included in each plan. Your data stays local in every tier, no Katsumii account required.",
       "feature": "Feature",
       "groups": [
         {
@@ -1869,13 +1869,13 @@
           "rows": [
             {
               "label": "Trade entries",
-              "demo": "max. 5",
+              "demo": "20",
               "light": "Unlimited",
               "pro": "Unlimited"
             },
             {
               "label": "Screenshot attachments",
-              "demo": true,
+              "demo": "max. 10",
               "light": true,
               "pro": true
             },
@@ -1886,14 +1886,20 @@
               "pro": true
             },
             {
-              "label": "Custom tags & setups",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "label": "Setups",
+              "demo": "3",
+              "light": "6",
+              "pro": "Unlimited"
+            },
+            {
+              "label": "Tags",
+              "demo": "Unlimited",
+              "light": "10",
+              "pro": "Unlimited"
             },
             {
               "label": "Trade templates",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             }
@@ -1903,27 +1909,21 @@
           "category": "Accounts",
           "rows": [
             {
-              "label": "Personal accounts",
+              "label": "Accounts (funded, challenge, personal)",
               "demo": "1",
-              "light": "max. 6",
-              "pro": "Unlimited"
-            },
-            {
-              "label": "Prop firm accounts",
-              "demo": false,
-              "light": false,
+              "light": "3",
               "pro": "Unlimited"
             },
             {
               "label": "Challenge progress tracking",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             },
             {
               "label": "Rule guardrails & alerts",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             }
           ]
@@ -1933,19 +1933,19 @@
           "rows": [
             {
               "label": "Backtest sessions",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "demo": "1",
+              "light": "3",
+              "pro": "Unlimited"
             },
             {
               "label": "CSV & FXReplay imports",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "One-click broker sync (MT5, ProjectX, Capital.com, OANDA)",
-              "demo": false,
+              "demo": true,
               "light": false,
               "pro": true
             }
@@ -1962,37 +1962,49 @@
             },
             {
               "label": "Calendar & history view",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "Setup performance breakdown",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "Session & day-of-week analysis",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
-              "label": "Consistency metrics",
-              "demo": false,
+              "label": "Effective vs planned RRR",
+              "demo": true,
+              "light": true,
+              "pro": true
+            },
+            {
+              "label": "Rolling edge, consistency metrics & Kelly sizing",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
-              "label": "Effective vs planned RRR",
-              "demo": false,
+              "label": "Mistake & mood diagnostics",
+              "demo": true,
+              "light": false,
+              "pro": true
+            },
+            {
+              "label": "Deep Chart",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
               "label": "HTML performance reports",
-              "demo": false,
+              "demo": "max. 2",
               "light": false,
               "pro": true
             }
@@ -2002,7 +2014,7 @@
           "category": "General",
           "rows": [
             {
-              "label": "100% offline",
+              "label": "Journal data stored locally",
               "demo": true,
               "light": true,
               "pro": true
@@ -2020,9 +2032,15 @@
               "pro": true
             },
             {
-              "label": "Data backup & restore",
-              "demo": false,
+              "label": "Manual backup export & import",
+              "demo": true,
               "light": true,
+              "pro": true
+            },
+            {
+              "label": "Automatic backups",
+              "demo": true,
+              "light": false,
               "pro": true
             }
           ]
@@ -2048,11 +2066,11 @@
       "steps": [
         {
           "title": "Get the installer",
-          "copy": "Checkout runs on Lemon Squeezy. Once payment clears, they email you the installer download link and your license key — the same email also links to your Lemon Squeezy customer portal, where the download stays available. Katsumii itself has no user account. The Windows installer is a signed {exe}; macOS ships as a signed {dmg}."
+          "copy": "Checkout runs on Lemon Squeezy. Once payment clears, they email you the installer download link and your license key — the same email also links to your Lemon Squeezy customer portal, where the download stays available. Katsumii itself has no user account. The Windows installer is a signed {exe}; a macOS version follows later."
         },
         {
           "title": "Install & unlock",
-          "copy": "Run the installer — no admin rights needed on Windows, standard drag-to-Applications on macOS. On first launch, paste your license key once. Everything after that is local."
+          "copy": "Run the installer — no admin rights needed. On first launch, paste your license key once. Your journal stays on your machine; the license is checked online about every three days."
         },
         {
           "title": "Start journaling",
@@ -2066,8 +2084,8 @@
     "everyLicense": [
       "One local file on your disk",
       "No Katsumii account",
-      "Works offline",
-      "Windows & macOS"
+      "Offline for up to 7 days at a time",
+      "Windows (macOS later)"
     ]
   },
   "faq": {
@@ -2097,22 +2115,22 @@
       {
         "category": "Getting started",
         "question": "Can I try Katsumii before buying?",
-        "answer": "Yes. The free Demo runs the real application with sample data, so you can open every screen and see how it works. You can log up to five trades of your own in one account. No sign-up and no payment details are required."
+        "answer": "Yes. The free Demo runs the real application for 21 days with every Professional feature and your own data: one account with up to 20 trades, plus one backtest session with 20 trades. Starting it needs an internet connection. No sign-up and no payment details are required, and your data stays when you activate a paid edition."
       },
       {
         "category": "Getting started",
         "question": "Which operating systems are supported?",
-        "answer": "Katsumii supports Windows 10 or newer and macOS 12 Monterey or newer. Windows 11 is recommended, and both Intel/AMD 64-bit and Apple Silicon systems are supported."
+        "answer": "Katsumii runs on Windows 10 or newer (64-bit); Windows 11 is recommended."
       },
       {
         "category": "Getting started",
-        "question": "Is anything different on macOS?",
-        "answer": "Only one thing: MetaTrader 5 sync needs a running MT5 terminal and therefore Windows. Everything else — manual and CSV imports, the other broker connections, analytics, reports and backups — works identically on macOS. API access may be paid, depends on your broker, and requires a matching API key."
+        "question": "Is there a macOS version?",
+        "answer": "Not yet. A macOS version is planned for later; there is no date yet."
       },
       {
         "category": "License",
         "question": "Is Katsumii a subscription or a one-time purchase?",
-        "answer": "A one-time purchase. You buy the licence once and keep using the app locally — no monthly fees, and nothing expires. Three editions are available: a free Demo, Lite and Professional."
+        "answer": "A one-time purchase. You buy the licence once and keep using the app locally — no monthly fees, and the paid licence does not expire. Three editions are available: a free 21-day Demo, Lite and Professional."
       },
       {
         "category": "License",
@@ -2162,17 +2180,17 @@
       {
         "category": "Data & privacy",
         "question": "Does Katsumii need an internet connection?",
-        "answer": "Not for the core journal. Journal, accounts, trades, and reports are fully local features, and your core data is available offline. Internet is required for product activation, updates, API sync, and integrations."
+        "answer": "Not for day-to-day journaling: accounts, trades, journal and analytics live on your machine. Internet is required to start the demo or activate a licence, for updates and for broker sync. A paid licence is checked online about every three days; after 7 days without a successful check Katsumii locks until it can connect again. Your data stays and can still be exported."
       },
       {
         "category": "Data & privacy",
         "question": "Are backups supported?",
-        "answer": "Yes. The paid editions write automatic backups on the schedule you choose — weekly, monthly or both — into a folder you pick, keep as many copies as you set, and restore the last one with a single click. Backups can also be exported and imported by hand."
+        "answer": "Yes. Every edition can export and import backups by hand. Professional and the Demo also write automatic backups on the schedule you choose — weekly, monthly or both — into a folder you pick, keep as many copies as you set, and restore the last one with a single click."
       },
       {
         "category": "Data & privacy",
         "question": "What happens if I lose my data?",
-        "answer": "Restore the last backup from inside the app, or copy a snapshot back to where the database belongs — Katsumii picks it up on the next start. Because everything sits in one SQLite file, a copy on a second drive is already a complete safety net."
+        "answer": "Import a backup from inside the app, or copy a snapshot back to where the database belongs — Katsumii picks it up on the next start. Because everything sits in one SQLite file, a copy on a second drive is already a complete safety net."
       }
     ],
     "brandSubtitle": "FAQ",
@@ -2240,6 +2258,8 @@
       "privacy": "Privacy - Katsumii",
       "terms": "Terms - Katsumii",
       "security": "Security - Katsumii",
+      "changelog": "Changelog - Katsumii",
+      "download": "Download - Katsumii",
       "welcome": "Welcome - Katsumii",
       "bugreport": "Report a Bug - Katsumii",
       "sandbox": "Sandbox - Katsumii",
@@ -2266,6 +2286,8 @@
       "privacy": "Learn how katsumii.com and the Katsumii desktop app handle privacy, local data, analytics, emails, and user rights.",
       "terms": "Read the terms for purchasing, downloading, licensing, and using Katsumii.",
       "security": "How to report a security vulnerability in Katsumii and what to expect after you do.",
+      "changelog": "Release notes for the Katsumii desktop app, newest version first.",
+      "download": "The Katsumii trading journal for Windows is coming soon. System requirements and update notes.",
       "welcome": "A guided introduction to Katsumii and the first steps for getting value from your trading journal.",
       "bugreport": "Report a Katsumii bug and share reproduction steps so the issue can be investigated.",
       "sandbox": "Work-in-progress preview of the upcoming Katsumii developer site.",
@@ -2614,7 +2636,8 @@
           "Your trading data (trades, journal entries, screenshots, settings) stays exclusively on your device. There is no cloud account, and we have no access to it.",
           "The website does not set cookies and does not use advertising trackers.",
           "We do not sell personal data and do not share it for advertising purposes.",
-          "Personal data is processed only as described in this policy."
+          "Personal data is processed only as described in this policy.",
+          "The app connects to the internet only for the demo and your licence and, if you switch them on or set them up, for update checks, exchange rates and broker integrations."
         ]
       },
       {
@@ -2674,39 +2697,48 @@
       {
         "title": "9. Katsumii App: License Activation and Update Check",
         "paragraphs": [
-          "License activation: When you activate the app, your license key is validated online against the Lemon Squeezy license API. This involves processing the license key, the activation status, an instance identifier, and technical connection data (IP address, timestamp). The purpose is managing your license and preventing abuse. The legal basis is Art. 6(1)(b) GDPR (performance of a contract) and Art. 6(1)(f) GDPR (protection against misuse).",
-          "Update check: The app may check whether a new version is available. This transmits the installed version number and technical connection data (IP address, timestamp) to the update server. No usage or trading data is transmitted, and no profiles are created. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in a secure, up-to-date product).",
-          "Beyond this, the app does not send any telemetry, usage, or crash data to us or to third parties."
+          "License activation and demo: when you start the demo, activate or deactivate a licence, or when the app re-validates it, the app contacts the Katsumii licensing gateway at license.katsumii.com. For Lite and Professional, a validation is due three days after the last successful check while you use the app; if the gateway cannot be reached, it is retried at most once a day. The gateway performs the licence operation with Lemon Squeezy and returns a signed, device-bound licence confirmation.",
+          "This processes the licence key (not for the demo), the activation status, an identifier and name of your installation, a pseudonymous device identifier that the app derives from a machine identifier of your operating system and the installation folder, and technical connection data (IP address, timestamp). The device identifier binds the licence to your device and ensures that the demo is granted only once per device. The legal basis is Art. 6(1)(b) GDPR (performance of a contract) and Art. 6(1)(f) GDPR (protection against misuse). No trading data, journal content or screenshots are transmitted. A paid licence remains usable offline for up to seven days after the last successful check; the demo ends after 21 days.",
+          "Update check: the app can check whether a newer version is available. The check is switched off by default and runs only when you trigger it or after you enable the automatic option. It retrieves a static file from www.katsumii.com; your installed version is not sent, the comparison happens on your device. The server receives only technical connection data (IP address, timestamp, the generic identifier \"Katsumii-Desktop\"). The legal basis is Art. 6(1)(b) GDPR for a check you trigger and your consent (Art. 6(1)(a) GDPR) for the automatic check, which you can switch off at any time.",
+          "Beyond the functions described in this and the following section, the app does not send any telemetry, usage or crash data to us or to third parties."
         ]
       },
       {
-        "title": "10. Contact by Email",
+        "title": "10. Katsumii App: Exchange Rates and Broker Integrations",
+        "paragraphs": [
+          "Exchange rates: the currency converter contacts api.frankfurter.dev only after you enable live rates. It sends the selected base currency and technical connection data (IP address, timestamp), but no amounts, trades or account data. You can switch live rates off at any time. The legal basis is your consent (Art. 6(1)(a) GDPR).",
+          "Broker and platform integrations: only if you set one up and use it, the app connects directly to the provider you chose (Capital.com, OANDA, ProjectX, Bybit, Binance or Coinbase) to retrieve your own account and trade data. MetaTrader 5 and NinjaTrader are read locally on your computer; Katsumii opens no internet connection for them. Your access credentials are stored in your operating system's credential store, not in the app database.",
+          "Neither credentials nor retrieved data are transmitted to us. The respective provider is an independent controller for the data it processes, and its own privacy policy applies."
+        ]
+      },
+      {
+        "title": "11. Contact by Email",
         "paragraphs": [
           "If you contact us by email, we process your email address, the content you provide, and, where applicable, your name solely to handle your request. The legal basis is Art. 6(1)(b) GDPR where your request relates to a contract or pre-contractual steps, and otherwise Art. 6(1)(f) GDPR (legitimate interest in responding to inquiries).",
           "We do not share this data without your consent and delete it once your request has been fully handled, unless statutory retention obligations require otherwise."
         ]
       },
       {
-        "title": "11. Recipients and Processors",
+        "title": "12. Recipients and Processors",
         "paragraphs": [
-          "We use service providers only as described in this policy: GitHub (hosting) and Umami Software (web analytics) process data as processors or under corresponding data protection agreements; Lemon Squeezy acts as an independent controller.",
+          "We use service providers only as described in this policy: GitHub (hosting of the website and of the update file) and Umami Software (web analytics) process data as processors or under corresponding data protection agreements; Lemon Squeezy acts as an independent controller, and our licensing gateway passes it only the data needed for your licence. If you use the exchange rates or a broker integration, your device contacts that provider directly.",
           "Beyond this, personal data is not disclosed to third parties unless we are legally obliged to do so (e.g. to authorities) or disclosure is necessary to establish, exercise, or defend legal claims."
         ]
       },
       {
-        "title": "12. International Data Transfers",
+        "title": "13. International Data Transfers",
         "paragraphs": [
           "Some of the service providers named above are based in the USA. Where personal data is transferred to the USA or other third countries, we rely on an adequacy decision of the EU Commission — in particular the EU-U.S. Data Privacy Framework for certified providers such as GitHub — or on the EU Standard Contractual Clauses pursuant to Art. 46(2)(c) GDPR, supplemented by additional safeguards where necessary."
         ]
       },
       {
-        "title": "13. Retention Periods",
+        "title": "14. Retention Periods",
         "paragraphs": [
           "We process personal data only for as long as necessary for the purposes stated or as required by statutory retention obligations (in Germany, for example, six or ten years for records relevant under commercial and tax law). After that, the data is deleted or anonymized."
         ]
       },
       {
-        "title": "14. Your Rights under the GDPR",
+        "title": "15. Your Rights under the GDPR",
         "paragraphs": [
           "As a data subject, you have the following rights under the GDPR:"
         ],
@@ -2724,37 +2756,37 @@
         ]
       },
       {
-        "title": "15. Right to Object (Art. 21 GDPR)",
+        "title": "16. Right to Object (Art. 21 GDPR)",
         "paragraphs": [
           "You have the right to object at any time, on grounds relating to your particular situation, to the processing of personal data concerning you that is based on Art. 6(1)(f) GDPR (legitimate interest). We will then no longer process the data unless we can demonstrate compelling legitimate grounds for the processing that override your interests, rights, and freedoms, or the processing serves to establish, exercise, or defend legal claims."
         ]
       },
       {
-        "title": "16. Notices for Users in the United States",
+        "title": "17. Notices for Users in the United States",
         "paragraphs": [
           "For users in the United States, in particular in California (CCPA/CPRA) and other states with privacy laws, the following applies in addition:",
           "We do not sell personal information and do not share it for cross-context behavioral advertising (no sale and no sharing within the meaning of the CCPA/CPRA). We do not use sensitive personal information and do not make automated decisions with legal effect.",
-          "Categories processed: identifiers (name, email address), commercial information (purchase history via Lemon Squeezy), and internet activity (exclusively aggregated, anonymized website statistics). Sources are the information you provide and your automatic website visit; purposes and recipients are described in this policy.",
+          "Categories processed: identifiers (name, email address, device identifier, IP address during licence checks), commercial information (purchase and licence data via Lemon Squeezy), and internet activity (exclusively aggregated, anonymized website statistics). Sources are the information you provide, the licence checks of the app and your automatic website visit; purposes and recipients are described in this policy.",
           "Depending on your state, you have the right to know, delete, and correct your personal information, and the right not to be discriminated against for exercising these rights. We honor such requests sent to info@katsumii.com even where statutory thresholds may not apply to us.",
           "Because we do not sell or share data and do not use tracking, browser signals such as Global Privacy Control or Do Not Track do not result in any different processing — the opt-outs they represent are already our default."
         ]
       },
       {
-        "title": "17. Children",
+        "title": "18. Children",
         "paragraphs": [
-          "Our website and the app are not directed at children under 16 years of age. We do not knowingly collect personal data from children. If you become aware that a child has provided us with personal data, please contact us at info@katsumii.com — we will delete the data promptly."
+          "Our website and the app are not directed at children, and using the app requires you to be at least 18 years old. We do not knowingly collect personal data from children. If you become aware that a child has provided us with personal data, please contact us at info@katsumii.com — we will delete the data promptly."
         ]
       },
       {
-        "title": "18. Data Security",
+        "title": "19. Data Security",
         "paragraphs": [
           "The website is delivered exclusively over an encrypted TLS connection (HTTPS). Fonts are self-hosted; visiting the website does not establish any connection to Google servers. Thanks to the app's local and offline architecture, your trading data remains on your device and is not exposed to any server-side access risk on our part."
         ]
       },
       {
-        "title": "19. Updates to This Policy",
+        "title": "20. Updates to This Policy",
         "paragraphs": [
-          "This privacy policy is effective as of July 3, 2026. We will update it if our services, the providers we use, or legal requirements change. The current version is always available at katsumii.com/privacy."
+          "This privacy policy is effective as of December 14, 2026. We will update it if our services, the providers we use, or legal requirements change. The current version is always available at katsumii.com/privacy."
         ]
       }
     ]
@@ -2785,6 +2817,46 @@
         "body": "Frederik Morbe (address as above) pursuant to Section 18 (2) MStV."
       }
     ]
+  },
+  "downloadPage": {
+    "hero": {
+      "label": "Download",
+      "title": "Coming soon",
+      "description": "Katsumii for Windows is not available for download yet."
+    },
+    "sections": [
+      {
+        "title": "1. Current status",
+        "paragraphs": [
+          "We are still working on the installer. As soon as it is ready, you will find it on this page."
+        ]
+      },
+      {
+        "title": "2. System requirements",
+        "paragraphs": [],
+        "list": [
+          "Windows 10 or 11, 64-bit",
+          "8 GB RAM",
+          "1 GB free storage",
+          "Display 1440 x 900 or larger",
+          "Internet connection for product activation, updates, API sync, and integrations"
+        ]
+      },
+      {
+        "title": "3. Already using a beta?",
+        "paragraphs": [
+          "Katsumii never installs anything by itself. What changed in each version is listed at katsumii.com/changelog.",
+          "Questions? Write to info@katsumii.com."
+        ]
+      }
+    ]
+  },
+  "changelogPage": {
+    "hero": {
+      "label": "Release notes",
+      "title": "Changelog",
+      "description": "What changed in the Katsumii desktop app, newest version first."
+    }
   },
   "securityPage": {
     "hero": {

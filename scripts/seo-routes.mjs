@@ -64,6 +64,8 @@ export const staticRouteMeta = [
   { path: "/privacy", source: "src/components/PrivacyPage.vue", titleKey: "common.pageTitles.privacy", descriptionKey: "common.pageDescriptions.privacy" },
   { path: "/terms", source: "src/components/TermsPage.vue", titleKey: "common.pageTitles.terms", descriptionKey: "common.pageDescriptions.terms" },
   { path: "/security", source: "src/components/SecurityPage.vue", titleKey: "common.pageTitles.security", descriptionKey: "common.pageDescriptions.security" },
+  { path: "/download", source: "src/components/DownloadPage.vue", titleKey: "common.pageTitles.download", descriptionKey: "common.pageDescriptions.download", robots: "noindex, follow" },
+  { path: "/changelog", source: "src/components/ChangelogPage.vue", titleKey: "common.pageTitles.changelog", descriptionKey: "common.pageDescriptions.changelog", robots: "noindex, follow" },
   { path: "/welcome", source: "src/components/WelcomePage.vue", titleKey: "common.pageTitles.welcome", descriptionKey: "common.pageDescriptions.welcome", robots: "noindex, follow" },
   { path: "/bugreport", source: "src/components/BugReportPage.vue", titleKey: "common.pageTitles.bugreport", descriptionKey: "common.pageDescriptions.bugreport", robots: "noindex, follow" },
   { path: "/sandbox", source: "src/components/SandboxPage.vue", titleKey: "common.pageTitles.sandbox", descriptionKey: "common.pageDescriptions.sandbox", robots: "noindex, follow" },

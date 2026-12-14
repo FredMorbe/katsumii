@@ -40,6 +40,8 @@ const appRoutes = new Set([
   '/terms',
   '/security',
   '/welcome',
+  '/changelog',
+  '/download',
 ])
 
 const localizedPreviewPath = (route, locale) => localizedRoutePath(route, locale).replace(/\/+$/, '')
@@ -186,6 +188,9 @@ const writeLegacyRedirectStubs = async (outDir) => {
       stubs.set(`/${legacy}${route.path}/`, `/${replacement}${route.path}/`)
     }
   }
+  // the app links to katsumii.com/support — the contact page is the support page
+  stubs.set('/support/', '/contact/')
+  for (const locale of SUPPORTED_LOCALES) stubs.set(`/${locale}/support/`, `/${locale}/contact/`)
   for (const path of LEGACY_PROTOTYPE_PATHS) stubs.set(`${path}/`, `/${DEFAULT_LOCALE}/app/`)
 
   await Promise.all([...stubs].map(async ([stubPath, target]) => {

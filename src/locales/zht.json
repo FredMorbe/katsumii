@@ -99,7 +99,7 @@
         "清晰。"
       ],
       "sub": "市場不會記得你的交易，Katsumii 會——每一條規則、每一次回撤、每一個模式，都存在你自己的電腦裡，別無他處。",
-      "ownership": "一次買斷，49 美元起。永久屬於你。",
+      "ownership": "一次買斷，19 美元起。永久屬於你。",
       "ctaPrimary": "即將開放下載",
       "ctaSecondary": "看看實際運作",
       "scroll": "向下捲動"
@@ -296,15 +296,14 @@
   "sysreq": {
     "aria": "相容性",
     "eyebrow": "相容性",
-    "headline": "支援 Windows 與 macOS。",
-    "sub": "兩個平台上的功能完全相同——只有 MetaTrader 5 同步需要 Windows。",
+    "headline": "支援 Windows，macOS 版日後推出。",
+    "sub": "Katsumii 先推出 Windows 版。macOS 版已在規劃中，目前尚無時程。",
     "runsOn": {
       "title": "可執行於",
       "items": [
         "Windows 10 或更新版本",
         "建議使用 Windows 11",
-        "macOS 12 Monterey 或更新版本",
-        "Intel/AMD 64-bit 與 Apple Silicon"
+        "Intel/AMD 64-bit"
       ]
     },
     "requirements": {
@@ -318,7 +317,7 @@
     },
     "integration": {
       "title": "整合說明",
-      "body": "MetaTrader 5 同步目前僅支援 Windows，並需要本機已安裝且正在執行的 MT5 終端機。在 macOS 上，Katsumii 支援手動匯入、分析、報告、備份與支援的 API 整合。"
+      "body": "MetaTrader 5 同步需要本機已安裝且正在執行的 MT5 終端機。"
     },
     "api": {
       "title": "API 存取",
@@ -1023,7 +1022,7 @@
       "eyebrow": "工具與報告",
       "title": "那些你本來就開著分頁的小工具。",
       "sub": "每一張桌面最後都會被同樣的六個小工具佔滿——部位大小計算機、R:R 視覺化、時區換算。Katsumii 把它們做進 App 裡，就放在它們要處理的資料旁邊，並且能把任何一組篩選條件變成可分享的離線報告。",
-      "note": "在付費授權中，本機備份會依你設定的排程在背景執行——一鍵就能還原到上一個確定沒問題的狀態。",
+      "note": "在 Professional 中，本機備份會依你設定的排程在背景執行——一鍵就能還原到上一個確定沒問題的狀態。",
       "items": [
         {
           "name": "R:R 視覺化",
@@ -1309,12 +1308,12 @@
     "network": {
       "eyebrow": "哪些東西會碰到網路",
       "title": "對於少數會往外送的東西，我們照實說。",
-      "sub": "「本機優先」是一個值得逐條說清楚的主張。以下是 Katsumii 中每一個可能連上網際網路的部分，以及它送出什麼。你的交易歷史不在這份清單上——而且當你離線時，這些功能要不照常運作，要不安靜地失敗。",
+      "sub": "「本機優先」是一個值得逐條說清楚的主張。以下是 Katsumii 中每一個可能連上網際網路的部分，以及它送出什麼。你的交易歷史不在這份清單上。離線時，更新與同步只是暫停；只有授權驗證至少每 7 天要成功一次。",
       "rows": [
         {
           "name": "授權檢查",
           "tag": "偶爾",
-          "copy": "驗證你的授權金鑰。只送出金鑰，不含任何交易相關資訊。與日誌儲存的位置完全分開。"
+          "copy": "大約每三天驗證一次授權。送出金鑰與裝置識別碼，不含任何交易相關資訊。若連續 7 天無法成功驗證，應用程式會鎖定，直到能重新連線。"
         },
         {
           "name": "更新檢查",
@@ -1336,12 +1335,12 @@
     "backups": {
       "eyebrow": "備份",
       "title": "本機不等於脆弱。",
-      "sub": "資料屬於你自己，代價就是沒有別人替你留著一份副本。付費授權替你補上這個缺口：一個背景工作會依你選的排程，把快照寫在資料庫旁邊，而你也可以隨時手動匯出完整副本。",
+      "sub": "資料屬於你自己，代價就是沒有別人替你留著一份副本。Professional 替你補上這個缺口：一個背景工作會依你選的排程，把快照寫在資料庫旁邊。手動匯出完整副本則是所有版本都能做。",
       "note": "快照能防止檔案損毀與操作失誤——但防不了筆電遺失。請在別的地方也留一份；這個檔案小到哪裡都放得下。",
       "steps": [
         {
           "title": "自動快照",
-          "copy": "在付費授權中，背景工作會依你選的排程複製資料庫——每週、每月或兩者皆可——並保留你指定的份數。"
+          "copy": "在 Professional 中，背景工作會依你選的排程複製資料庫——每週、每月或兩者皆可——並保留你指定的份數。"
         },
         {
           "title": "隨時匯出",
@@ -1762,8 +1761,8 @@
         "text": "一次付費，長期使用。"
       },
       {
-        "title": "本地離線",
-        "text": "不需要雲端帳號。"
+        "title": "離線可用",
+        "text": "付費授權每隔幾天會連網驗證一次，離線時最多可繼續使用 7 天。"
       },
       {
         "title": "升級路徑",
@@ -1774,7 +1773,7 @@
       "label": "價格",
       "headlineA": "一次付費。",
       "headlineB": "永久屬於你。",
-      "description": "無訂閱、無雲端帳號，資料不離開你的電腦。選擇最適合你交易方式的版本。"
+      "description": "無訂閱、無雲端帳號，交易資料不離開你的電腦。選擇最適合你交易方式的版本。"
     },
     "nav": {
       "home": "返回首頁",
@@ -1787,59 +1786,60 @@
         "price": "$0",
         "seats": "1",
         "seatsLabel": "帳戶",
-        "entries": "5",
+        "entries": "20",
         "entriesLabel": "交易記錄",
         "inclusionLabel": null,
-        "description": "以範例資料試用真正的應用程式——一個帳戶與五筆自己的交易。無需註冊，無需承諾。",
+        "description": "用你自己的資料，試用 Professional 全部功能 21 天。無需註冊，也不需要付款資料。",
         "features": [
-          "以範例資料瀏覽所有畫面",
-          "可自行記錄最多 5 筆交易",
-          "基本分析概覽",
-          "完全離線運行"
+          "21 天 Professional 全部功能",
+          "1 個帳戶與 20 筆交易",
+          "1 個回測 Session，含 20 筆交易",
+          "3 個策略、10 張截圖、2 份報告",
+          "啟用 Demo 需要網路連線"
         ],
         "cta": "試用 Demo"
       },
       "light": {
         "name": "Lite",
-        "price": "$49",
+        "price": "$19",
         "priceNote": "一次性",
-        "seats": "6",
-        "seatsLabel": "個人帳戶",
+        "seats": "3",
+        "seatsLabel": "使用中帳戶",
         "entries": "無限",
         "entriesLabel": "交易記錄",
         "inclusionLabel": null,
         "description": "適合需要基本分析和完善交易記錄的清晰日誌管理。",
         "features": [
           "無限交易記錄",
-          "截圖日誌",
-          "標籤、策略與篩選",
+          "Funded、Challenge 與個人帳戶",
+          "規則追蹤與提醒",
+          "3 個回測 Session",
+          "6 個策略與 10 個標籤",
           "CSV 與 FXReplay 匯入",
-          "回測 Session",
-          "核心統計與分析",
-          "日曆與歷史檢視",
+          "核心統計與日曆",
           "終身授權"
         ],
         "cta": "購買 Lite"
       },
       "professional": {
         "name": "Professional",
-        "price": "$89",
+        "price": "$29",
         "priceNote": "一次性",
         "seats": "無限",
-        "seatsLabel": "帳戶（含 Prop）",
+        "seatsLabel": "帳戶",
         "entries": "無限",
         "entriesLabel": "交易記錄",
         "inclusionLabel": "LITE +",
-        "description": "適合認真優化流程、管理 Prop 帳戶並深度追蹤績效的交易者。",
+        "description": "適合帳戶超過三個、想自動匯入並深入檢視績效的交易者。",
         "features": [
           "包含 Lite 所有功能",
-          "Prop 帳戶管理",
-          "挑戰進度追蹤",
-          "一鍵券商同步：MT5、ProjectX、Capital.com、OANDA",
+          "帳戶、回測、策略與標籤皆無上限",
+          "一鍵券商同步：MT5, ProjectX, Capital.com, OANDA",
           "HTML 績效報告",
-          "進階策略分析",
-          "一致性指標",
-          "規則追蹤與提醒"
+          "進階分析與 Kelly 部位計算",
+          "錯誤與情緒分析",
+          "Deep Chart",
+          "自動備份"
         ],
         "cta": "購買 Professional"
       }
@@ -1861,7 +1861,7 @@
     "comparison": {
       "kicker": "方案一覽",
       "headline": "功能比較",
-      "description": "清楚了解每個方案包含的內容。所有版本皆離線運行，無需帳號。",
+      "description": "清楚了解每個方案包含的內容。所有版本的資料都存在本機，不需要 Katsumii 帳號。",
       "feature": "功能",
       "groups": [
         {
@@ -1869,13 +1869,13 @@
           "rows": [
             {
               "label": "交易記錄",
-              "demo": "最多 5 筆",
+              "demo": "20",
               "light": "無限",
               "pro": "無限"
             },
             {
               "label": "截圖附件",
-              "demo": true,
+              "demo": "最多 10 張",
               "light": true,
               "pro": true
             },
@@ -1886,14 +1886,20 @@
               "pro": true
             },
             {
-              "label": "自訂標籤與策略",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "label": "策略",
+              "demo": "3",
+              "light": "6",
+              "pro": "無限"
+            },
+            {
+              "label": "標籤",
+              "demo": "無限",
+              "light": "10",
+              "pro": "無限"
             },
             {
               "label": "交易範本",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             }
@@ -1903,27 +1909,21 @@
           "category": "帳戶",
           "rows": [
             {
-              "label": "個人帳戶",
+              "label": "帳戶（Funded、Challenge、個人）",
               "demo": "1",
-              "light": "最多 6 個",
-              "pro": "無限"
-            },
-            {
-              "label": "Prop Firm 帳戶",
-              "demo": false,
-              "light": false,
+              "light": "3",
               "pro": "無限"
             },
             {
               "label": "挑戰進度追蹤",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             },
             {
               "label": "規則防護與提醒",
-              "demo": false,
-              "light": false,
+              "demo": true,
+              "light": true,
               "pro": true
             }
           ]
@@ -1933,19 +1933,19 @@
           "rows": [
             {
               "label": "回測 Session",
-              "demo": false,
-              "light": true,
-              "pro": true
+              "demo": "1",
+              "light": "3",
+              "pro": "無限"
             },
             {
               "label": "CSV 與 FXReplay 匯入",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
-              "label": "一鍵券商同步（MT5、ProjectX、Capital.com、OANDA）",
-              "demo": false,
+              "label": "一鍵券商同步（MT5, ProjectX, Capital.com, OANDA）",
+              "demo": true,
               "light": false,
               "pro": true
             }
@@ -1962,37 +1962,49 @@
             },
             {
               "label": "日曆與歷史檢視",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "策略績效分析",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
               "label": "交易時段與星期分析",
-              "demo": false,
+              "demo": true,
               "light": true,
               "pro": true
             },
             {
-              "label": "一致性指標",
-              "demo": false,
+              "label": "實際 vs. 計畫 RRR",
+              "demo": true,
+              "light": true,
+              "pro": true
+            },
+            {
+              "label": "滾動優勢、一致性指標與 Kelly 部位計算",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
-              "label": "實際 vs. 計畫 RRR",
-              "demo": false,
+              "label": "錯誤與情緒分析",
+              "demo": true,
+              "light": false,
+              "pro": true
+            },
+            {
+              "label": "Deep Chart",
+              "demo": true,
               "light": false,
               "pro": true
             },
             {
               "label": "HTML 績效報告",
-              "demo": false,
+              "demo": "最多 2 份",
               "light": false,
               "pro": true
             }
@@ -2002,7 +2014,7 @@
           "category": "一般",
           "rows": [
             {
-              "label": "100% 離線",
+              "label": "日誌資料存在本機",
               "demo": true,
               "light": true,
               "pro": true
@@ -2020,9 +2032,15 @@
               "pro": true
             },
             {
-              "label": "資料備份與還原",
-              "demo": false,
+              "label": "手動匯出與匯入備份",
+              "demo": true,
               "light": true,
+              "pro": true
+            },
+            {
+              "label": "自動備份",
+              "demo": true,
+              "light": false,
               "pro": true
             }
           ]
@@ -2048,11 +2066,11 @@
       "steps": [
         {
           "title": "取得安裝程式",
-          "copy": "結帳由 Lemon Squeezy 處理。付款完成後，他們會用 Email 寄給你安裝程式的下載連結與授權金鑰——同一封信也會連到你的 Lemon Squeezy 客戶入口，下載連結會一直保留在那裡。Katsumii 本身沒有使用者帳號。Windows 安裝程式是已簽章的 {exe}；macOS 則是已簽章的 {dmg}。"
+          "copy": "結帳由 Lemon Squeezy 處理。付款完成後，他們會用 Email 寄給你安裝程式的下載連結與授權金鑰——同一封信也會連到你的 Lemon Squeezy 客戶入口，下載連結會一直保留在那裡。Katsumii 本身沒有使用者帳號。Windows 安裝程式是已簽章的 {exe}；macOS 版日後推出。"
         },
         {
           "title": "安裝並解鎖",
-          "copy": "執行安裝程式——Windows 不需要系統管理員權限，macOS 則是照慣例拖進「應用程式」資料夾。首次啟動時貼上一次授權金鑰。在那之後的一切都在本機進行。"
+          "copy": "執行安裝程式——不需要系統管理員權限。首次啟動時貼上一次授權金鑰。你的日誌留在你的電腦上；授權大約每三天連網驗證一次。"
         },
         {
           "title": "開始記錄",
@@ -2066,8 +2084,8 @@
     "everyLicense": [
       "硬碟上的一個本機檔案",
       "不需要 Katsumii 帳號",
-      "離線也能運作",
-      "Windows 與 macOS"
+      "可連續離線使用 7 天",
+      "Windows（macOS 日後推出）"
     ]
   },
   "faq": {
@@ -2097,22 +2115,22 @@
       {
         "category": "入門",
         "question": "購買前可以試用 Katsumii 嗎？",
-        "answer": "可以。免費 Demo 會以範例資料執行真正的應用程式，讓你打開每一個畫面實際了解。你也可以在一個帳戶中自行記錄最多五筆交易。無需註冊，也不需要付款資料。"
+        "answer": "可以。免費 Demo 就是完整的應用程式，21 天內可用你自己的資料使用 Professional 全部功能：一個帳戶最多 20 筆交易，另加一個含 20 筆交易的回測 Session。啟用時需要網路連線。無需註冊，也不需要付款資料；啟用付費版本後，資料會保留。"
       },
       {
         "category": "入門",
         "question": "支援哪些作業系統？",
-        "answer": "Katsumii 支援 Windows 10 或更新版本，以及 macOS 12 Monterey 或更新版本。建議使用 Windows 11，並支援 Intel/AMD 64-bit 與 Apple Silicon 系統。"
+        "answer": "Katsumii 支援 Windows 10 或更新版本（64 位元），建議使用 Windows 11。"
       },
       {
         "category": "入門",
-        "question": "在 macOS 上有什麼不同嗎？",
-        "answer": "只有一點：MetaTrader 5 同步需要執行中的 MT5 終端機，因此僅限 Windows。其餘功能——手動與 CSV 匯入、其他券商連線、分析、報告與備份——在 macOS 上完全相同。API 存取可能需付費、取決於你的券商，並需要對應的 API 金鑰。"
+        "question": "有 macOS 版嗎？",
+        "answer": "目前還沒有。macOS 版預計日後推出，尚無時程。"
       },
       {
         "category": "授權",
         "question": "Katsumii 是訂閱制還是一次買斷？",
-        "answer": "一次買斷。授權只需購買一次，即可繼續在本機使用——沒有月費，也不會過期。共有三種版本：免費 Demo、Lite 與 Professional。"
+        "answer": "一次買斷。授權只需購買一次，即可繼續在本機使用——沒有月費，付費授權也不會過期。共有三種版本：免費 21 天 Demo、Lite 與 Professional。"
       },
       {
         "category": "授權",
@@ -2162,17 +2180,17 @@
       {
         "category": "資料與隱私",
         "question": "Katsumii 需要網路連線嗎？",
-        "answer": "核心交易日誌不需要。日誌、帳戶、交易與報告均為完全本地功能，核心資料可離線使用。產品啟用、更新、API 同步與整合功能需要網路連線。"
+        "answer": "日常記錄不需要：帳戶、交易、日誌與分析都存在你的電腦上。啟用 Demo 或授權、檢查更新以及券商同步時需要網路。付費授權大約每三天連網驗證一次；若連續 7 天無法成功驗證，Katsumii 會鎖定，直到能重新連線。你的資料會保留，仍然可以匯出。"
       },
       {
         "category": "資料與隱私",
         "question": "支援備份嗎？",
-        "answer": "支援。付費版本會依你選擇的排程自動備份——每週、每月或兩者皆可——存入你指定的資料夾，保留你設定的份數，並可一鍵還原最近一次備份。備份也可以手動匯出與匯入。"
+        "answer": "支援。所有版本都可以手動匯出與匯入備份。Professional 與 Demo 另外會依你選擇的排程自動備份——每週、每月或兩者皆可——存入你指定的資料夾，保留你設定的份數，並可一鍵還原最近一次備份。"
       },
       {
         "category": "資料與隱私",
         "question": "如果資料遺失了怎麼辦？",
-        "answer": "可在應用程式內還原最近一次備份，或把備份檔複製回資料庫原本的位置——Katsumii 會在下次啟動時接手。由於所有資料都在單一 SQLite 檔案中，在第二顆硬碟上存一份副本就已是完整的保險。"
+        "answer": "可在應用程式內匯入備份，或把備份檔複製回資料庫原本的位置——Katsumii 會在下次啟動時接手。由於所有資料都在單一 SQLite 檔案中，在第二顆硬碟上存一份副本就已是完整的保險。"
       }
     ],
     "brandSubtitle": "常見問題",
@@ -2240,6 +2258,8 @@
       "privacy": "隱私權 - Katsumii",
       "terms": "服務條款 - Katsumii",
       "security": "資安 - Katsumii",
+      "changelog": "更新日誌 - Katsumii",
+      "download": "下載 - Katsumii",
       "welcome": "歡迎 - Katsumii",
       "bugreport": "回報問題 - Katsumii",
       "sandbox": "沙盒 - Katsumii",
@@ -2266,6 +2286,8 @@
       "privacy": "了解 katsumii.com 與 Katsumii 桌面 App 如何處理隱私、本地資料、分析、Email 與使用者權利。",
       "terms": "閱讀購買、下載、授權與使用 Katsumii 的服務條款。",
       "security": "如何回報 Katsumii 的資安漏洞，以及回報後可以期待什麼。",
+      "changelog": "Katsumii 桌面版的版本說明，最新版本排在最前面。",
+      "download": "Katsumii 交易日誌 Windows 版即將推出。系統需求與更新說明。",
       "welcome": "Katsumii 的導覽介紹，協助你開始使用交易日誌並建立清楚流程。",
       "bugreport": "回報 Katsumii 問題並提供重現步驟，協助我們調查。",
       "sandbox": "即將推出的 Katsumii 開發者網站的製作中預覽。",
@@ -2621,7 +2643,8 @@
           "你的交易資料（交易紀錄、日誌、截圖、設定）僅儲存在你的裝置上。沒有雲端帳號，我們也無法存取這些資料。",
           "本網站不使用 Cookie，也不使用廣告追蹤器。",
           "我們不出售個人資料，也不會為廣告目的分享個人資料。",
-          "個人資料僅依本政策所述方式處理。"
+          "個人資料僅依本政策所述方式處理。",
+          "應用程式僅為 Demo 與授權連上網路；更新檢查、匯率與券商串接則僅在你開啟或設定後才會連線。"
         ]
       },
       {
@@ -2681,39 +2704,48 @@
       {
         "title": "9. Katsumii 應用程式：授權啟用與更新檢查",
         "paragraphs": [
-          "授權啟用：啟用應用程式時，你的授權金鑰會透過 Lemon Squeezy 授權 API 於線上驗證。過程中會處理授權金鑰、啟用狀態、執行個體識別碼及技術連線資料（IP 位址、時間戳記）。目的為管理你的授權並防止濫用。法律依據為 GDPR 第 6 條第 1 項 b 款（履行契約）及 f 款（防止濫用）。",
-          "更新檢查：應用程式可檢查是否有新版本。過程中會將已安裝的版本號與技術連線資料（IP 位址、時間戳記）傳送至更新伺服器。不會傳輸任何使用或交易資料，也不建立輪廓。法律依據為 GDPR 第 6 條第 1 項 f 款（對安全且最新產品之正當利益）。",
-          "除此之外，本應用程式不會向我們或第三方傳送任何遙測、使用或當機資料。"
+          "授權啟用與 Demo：當你啟動 Demo、啟用或停用授權，或應用程式重新驗證授權時，應用程式會連線至 license.katsumii.com 的 Katsumii 授權閘道。Lite 與 Professional 在距上次驗證成功三天後、且你使用應用程式時需再次驗證；若無法連上閘道，每天最多重試一次。閘道向 Lemon Squeezy 執行授權作業，並回傳經簽章、綁定你裝置的授權確認。",
+          "過程中會處理授權金鑰（Demo 不需要）、啟用狀態、你的安裝之識別碼與名稱、應用程式依作業系統的電腦識別碼與安裝資料夾推導出的假名化裝置識別碼，以及技術連線資料（IP 位址、時間戳記）。裝置識別碼用於將授權綁定你的裝置，並確保每部裝置僅能使用一次 Demo。法律依據為 GDPR 第 6 條第 1 項 b 款（履行契約）及 f 款（防止濫用）。不會傳輸交易資料、日誌內容或截圖。付費授權在最後一次驗證成功後最多可離線使用七天；Demo 於 21 天後結束。",
+          "更新檢查：應用程式可檢查是否有新版本。此功能預設關閉，僅在你手動觸發或啟用自動檢查後執行。它會從 www.katsumii.com 取得一個靜態檔案；不會傳送你已安裝的版本號，比對在你的裝置上完成。伺服器僅收到技術連線資料（IP 位址、時間戳記、通用識別字串「Katsumii-Desktop」）。手動檢查的法律依據為 GDPR 第 6 條第 1 項 b 款；自動檢查的法律依據為你的同意（第 6 條第 1 項 a 款），你可隨時關閉。",
+          "除本節與下一節所述功能外，本應用程式不會向我們或第三方傳送任何遙測、使用或當機資料。"
         ]
       },
       {
-        "title": "10. 透過 Email 聯絡",
+        "title": "10. Katsumii 應用程式：匯率與券商串接",
+        "paragraphs": [
+          "匯率：匯率換算工具僅在你啟用即時匯率後才會連線至 api.frankfurter.dev。傳送的內容為所選的基準貨幣與技術連線資料（IP 位址、時間戳記），不含金額、交易或帳戶資料。你可隨時關閉即時匯率。法律依據為你的同意（GDPR 第 6 條第 1 項 a 款）。",
+          "券商與平台串接：僅在你自行設定並使用時，應用程式才會直接連線至你選擇的服務商（Capital.com, OANDA, ProjectX, Bybit, Binance 或 Coinbase），取得你自己的帳戶與交易資料。MetaTrader 5 與 NinjaTrader 在你的電腦上本機讀取，Katsumii 不會為此建立網路連線。你的存取憑證儲存在作業系統的憑證管理員中，而非應用程式資料庫。",
+          "憑證與取得的資料皆不會傳送給我們。各服務商就其處理的資料為獨立的控制者，適用其自身的隱私權政策。"
+        ]
+      },
+      {
+        "title": "11. 透過 Email 聯絡",
         "paragraphs": [
           "若你透過 Email 聯絡我們，我們僅為處理你的請求而處理你的 Email 位址、你提供的內容及（如適用）你的姓名。若你的請求與契約或締約前措施相關，法律依據為 GDPR 第 6 條第 1 項 b 款；其他情形則為 f 款（回覆詢問之正當利益）。",
           "未經你同意，我們不會分享這些資料，並會在請求處理完畢後刪除，除非法定保存義務另有要求。"
         ]
       },
       {
-        "title": "11. 資料接收者與受託處理者",
+        "title": "12. 資料接收者與受託處理者",
         "paragraphs": [
-          "我們僅依本政策所述使用服務供應商：GitHub（代管）與 Umami Software（網站分析）作為受託處理者或依相應資料保護協議處理資料；Lemon Squeezy 則為獨立的資料控制者。",
+          "我們僅依本政策所述使用服務供應商：GitHub（網站與更新檔案的代管）與 Umami Software（網站分析）作為受託處理者或依相應資料保護協議處理資料；Lemon Squeezy 為獨立的資料控制者，我們的授權閘道僅向其傳遞授權所需的資料。若你使用匯率或券商串接，你的裝置會直接連線至該服務商。",
           "除此之外，我們不會向第三方揭露個人資料，除非法律要求（例如對主管機關）或為主張、行使或防禦法律請求權所必要。"
         ]
       },
       {
-        "title": "12. 國際資料傳輸",
+        "title": "13. 國際資料傳輸",
         "paragraphs": [
           "上述部分服務供應商位於美國。若個人資料傳輸至美國或其他第三國，我們將依據歐盟執委會的適足性決定 — 特別是針對 GitHub 等已認證供應商的歐盟-美國資料隱私框架 — 或依 GDPR 第 46 條第 2 項 c 款之歐盟標準契約條款，並於必要時輔以額外保護措施。"
         ]
       },
       {
-        "title": "13. 資料保存期間",
+        "title": "14. 資料保存期間",
         "paragraphs": [
           "我們僅在達成上述目的所需期間內，或依法定保存義務（例如德國商業與稅務相關文件須保存六年或十年）處理個人資料。期滿後，資料將被刪除或匿名化。"
         ]
       },
       {
-        "title": "14. 你依 GDPR 享有的權利",
+        "title": "15. 你依 GDPR 享有的權利",
         "paragraphs": [
           "作為資料當事人，你依 GDPR 享有下列權利："
         ],
@@ -2731,37 +2763,37 @@
         ]
       },
       {
-        "title": "15. 反對權（GDPR 第 21 條）",
+        "title": "16. 反對權（GDPR 第 21 條）",
         "paragraphs": [
           "基於你特殊處境之理由，你有權隨時反對我們依 GDPR 第 6 條第 1 項 f 款（正當利益）對你個人資料之處理。屆時我們將停止處理該資料，除非我們能證明有凌駕於你的利益、權利與自由之強制性正當理由，或該處理係為主張、行使或防禦法律請求權。"
         ]
       },
       {
-        "title": "16. 美國使用者專屬說明",
+        "title": "17. 美國使用者專屬說明",
         "paragraphs": [
           "對於美國使用者，特別是加州（CCPA/CPRA）及其他訂有隱私法之州的使用者，另適用以下說明：",
           "我們不出售個人資訊，也不為跨情境行為廣告分享個人資訊（無 CCPA/CPRA 所稱之 sale 或 sharing）。我們不使用敏感個人資訊，也不做出具法律效果的自動化決策。",
-          "處理的類別：識別碼（姓名、Email 位址）、商業資訊（透過 Lemon Squeezy 的購買紀錄）及網路活動（僅限彙總且匿名化的網站統計）。來源為你提供的資訊及你造訪網站時的自動處理；目的與接收者如本政策所述。",
+          "處理的類別：識別碼（姓名、Email 位址、裝置識別碼、授權驗證時的 IP 位址）、商業資訊（透過 Lemon Squeezy 的購買與授權資料）及網路活動（僅限彙總且匿名化的網站統計）。來源為你提供的資訊、應用程式的授權驗證，以及你造訪網站時的自動處理；目的與接收者如本政策所述。",
           "依你所在州別，你可能享有知悉、刪除及更正個人資訊的權利，以及行使這些權利不受歧視的權利。即使法定門檻可能不適用於我們，我們仍會回應寄至 info@katsumii.com 的相關請求。",
           "由於我們不出售或分享資料，也不使用追蹤，Global Privacy Control 或 Do Not Track 等瀏覽器訊號不會導致任何不同的處理 — 這些訊號所代表的退出選項本來就是我們的預設狀態。"
         ]
       },
       {
-        "title": "17. 未成年人",
+        "title": "18. 未成年人",
         "paragraphs": [
-          "本網站與應用程式並非以未滿 16 歲之兒童為對象。我們不會在知情的情況下收集兒童的個人資料。若你發現有兒童向我們提供了個人資料，請透過 info@katsumii.com 聯絡我們 — 我們將立即刪除該資料。"
+          "本網站與應用程式並非以兒童為對象，使用應用程式須年滿 18 歲。我們不會在知情的情況下收集兒童的個人資料。若你發現有兒童向我們提供了個人資料，請透過 info@katsumii.com 聯絡我們 — 我們將立即刪除該資料。"
         ]
       },
       {
-        "title": "18. 資料安全",
+        "title": "19. 資料安全",
         "paragraphs": [
           "本網站僅透過加密的 TLS 連線（HTTPS）提供。字型皆為本機載入；造訪本網站不會與 Google 伺服器建立任何連線。由於應用程式採本機離線架構，你的交易資料保留在你的裝置上，不存在我們伺服器端存取的風險。"
         ]
       },
       {
-        "title": "19. 政策更新",
+        "title": "20. 政策更新",
         "paragraphs": [
-          "本隱私權政策自 2026 年 7 月 3 日起生效。若我們的服務、所使用的供應商或法律要求有所變更，我們將更新本政策。最新版本隨時可於 katsumii.com/privacy 查閱。"
+          "本隱私權政策自 2026 年 12 月 14 日起生效。若我們的服務、所使用的供應商或法律要求有所變更，我們將更新本政策。最新版本隨時可於 katsumii.com/privacy 查閱。"
         ]
       }
     ]
@@ -2792,6 +2824,46 @@
         "body": "Frederik Morbe（地址同上），依 MStV 第 18 條第 2 項。"
       }
     ]
+  },
+  "downloadPage": {
+    "hero": {
+      "label": "下載",
+      "title": "即將推出",
+      "description": "Katsumii Windows 版目前還無法下載。"
+    },
+    "sections": [
+      {
+        "title": "1. 目前狀態",
+        "paragraphs": [
+          "安裝程式仍在製作中。完成後，你可以在這個頁面下載。"
+        ]
+      },
+      {
+        "title": "2. 系統需求",
+        "paragraphs": [],
+        "list": [
+          "Windows 10 或 11（64 位元）",
+          "8 GB RAM",
+          "1 GB 可用儲存空間",
+          "螢幕解析度 1440 x 900 以上",
+          "產品啟用、更新、API 同步與整合功能需要網路連線"
+        ]
+      },
+      {
+        "title": "3. 已經在使用測試版？",
+        "paragraphs": [
+          "Katsumii 不會自行安裝任何東西。每個版本的變更內容列在 katsumii.com/changelog。",
+          "有問題嗎？寫信到 info@katsumii.com。"
+        ]
+      }
+    ]
+  },
+  "changelogPage": {
+    "hero": {
+      "label": "版本說明",
+      "title": "更新日誌",
+      "description": "Katsumii 桌面版的變更內容，最新版本排在最前面。條目內容以英文撰寫。"
+    }
   },
   "securityPage": {
     "hero": {
