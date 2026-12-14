@@ -2066,7 +2066,7 @@
       "steps": [
         {
           "title": "Installer holen",
-          "copy": "Der Checkout läuft über Lemon Squeezy. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel — dieselbe Mail verlinkt auch dein Lemon-Squeezy-Kundenportal, wo der Download verfügbar bleibt. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine signierte {exe}; eine macOS-Version folgt später."
+          "copy": "Der Checkout läuft über Dodo Payments. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel; beides bekommst du auch erneut im Kundenportal von Dodo Payments. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine signierte {exe}; eine macOS-Version folgt später."
         },
         {
           "title": "Installieren & freischalten",
@@ -2077,7 +2077,7 @@
           "copy": "Wähl einen Modus (Funded, Challenge, Personal, Backtest), leg dein erstes Konto an und trag einen Trade ein — oder importier eine vorhandene Broker-CSV und lass Katsumii das Log auffüllen. Das Handbuch führt dich durch die erste Woche, wenn du einen geführten Weg willst."
         }
       ],
-      "footPre": "Download oder Lizenzschlüssel verlegt? Schau zuerst in dein Lemon-Squeezy-Kundenportal (verlinkt in der Kaufmail) — oder melde dich über",
+      "footPre": "Download oder Lizenzschlüssel verlegt? Schau zuerst ins Kundenportal von Dodo Payments (Anmeldung mit der E-Mail-Adresse deines Kaufs) — oder melde dich über",
       "footLink": "Kontakt",
       "footPost": "und wir schicken ihn erneut."
     },
@@ -2392,7 +2392,7 @@
         "paragraphs": [
           "Diese AGB regeln den Zugriff auf und die Nutzung von Katsumii, einschließlich der Website katsumii.com, der Katsumii Desktop-App, Demo-Versionen, Dokumentation, Lizenzschlüssel, Updates und Support-Kommunikation.",
           "Katsumii wird von Frederik Morbe bereitgestellt (Anbieter, wir, uns). Kontakt: info@katsumii.com. Website: katsumii.com.",
-          "Wenn der Checkout Lemon Squeezy, LLC oder einen anderen Merchant of Record als Verkäufer ausweist, übernimmt dieser Merchant of Record die Zahlungsabwicklung, Steuern, Rechnungen, Chargebacks und gesetzliche Pflichten im Zusammenhang mit dem Kaufvorgang. Diese AGB regeln weiterhin deine Softwarelizenz und die Nutzung von Katsumii."
+          "Wenn der Checkout Dodo Payments, Inc. oder einen anderen Merchant of Record als Verkäufer ausweist, übernimmt dieser Merchant of Record die Zahlungsabwicklung, Steuern, Rechnungen, Chargebacks und gesetzliche Pflichten im Zusammenhang mit dem Kaufvorgang. Diese AGB regeln weiterhin deine Softwarelizenz und die Nutzung von Katsumii."
         ]
       },
       {
@@ -2680,11 +2680,11 @@
         ]
       },
       {
-        "title": "7. Kauf und Zahlungsabwicklung (Lemon Squeezy)",
+        "title": "7. Kauf und Zahlungsabwicklung (Dodo Payments)",
         "paragraphs": [
-          "Der Verkauf der Katsumii-Lizenzen erfolgt über Lemon Squeezy, LLC (USA) als Merchant of Record. Lemon Squeezy ist dein Vertragspartner für den Kauf und handelt für die Zahlungsabwicklung als eigenständiger datenschutzrechtlicher Verantwortlicher.",
-          "Im Checkout verarbeitet Lemon Squeezy insbesondere Name, E-Mail-Adresse, Rechnungs- und Steuerdaten sowie Zahlungsdaten. Für diese Verarbeitung gilt ergänzend die Datenschutzerklärung von Lemon Squeezy (lemonsqueezy.com/privacy).",
-          "Wir selbst erhalten von Lemon Squeezy nur die Informationen, die für Lizenzverwaltung und Support erforderlich sind (insbesondere Name, E-Mail-Adresse, Bestell- und Lizenzdaten) — keine vollständigen Zahlungsdaten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung); die Aufbewahrung von Rechnungs- und Buchungsdaten erfolgt zusätzlich zur Erfüllung gesetzlicher Pflichten (Art. 6 Abs. 1 lit. c DSGVO)."
+          "Der Verkauf der Katsumii-Lizenzen erfolgt über Dodo Payments, Inc. (USA) als Merchant of Record. Dodo Payments ist dein Vertragspartner für den Kauf und handelt für die Zahlungsabwicklung als eigenständiger datenschutzrechtlicher Verantwortlicher. Vertreter in der EU nach Art. 27 DSGVO ist die Rickert Rechtsanwaltsgesellschaft mbH, Colmantstraße 15, 53115 Bonn.",
+          "Im Checkout verarbeitet Dodo Payments insbesondere Name, E-Mail-Adresse, Rechnungs- und Steuerdaten sowie Zahlungsdaten. Für diese Verarbeitung gilt ergänzend die Datenschutzerklärung von Dodo Payments (dodopayments.com/legal/privacy-policy). Nach dieser übermittelt Dodo Payments Daten auch in Länder außerhalb der EU und stützt sich, wo kein Angemessenheitsbeschluss besteht, auf Standardvertragsklauseln.",
+          "Wir selbst erhalten von Dodo Payments nur die Informationen, die für Lizenzverwaltung und Support erforderlich sind (insbesondere Name, E-Mail-Adresse, Bestell- und Lizenzdaten) — keine vollständigen Zahlungsdaten. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung); die Aufbewahrung von Rechnungs- und Buchungsdaten erfolgt zusätzlich zur Erfüllung gesetzlicher Pflichten (Art. 6 Abs. 1 lit. c DSGVO)."
         ]
       },
       {
@@ -2697,7 +2697,7 @@
       {
         "title": "9. Katsumii-App: Lizenzaktivierung und Update-Prüfung",
         "paragraphs": [
-          "Lizenzaktivierung und Demo: Wenn du die Demo startest, eine Lizenz aktivierst oder deaktivierst oder die App sie erneut prüft, kontaktiert die App das Katsumii-Lizenzgateway unter license.katsumii.com. Bei Lite und Professional wird drei Tage nach der letzten erfolgreichen Prüfung eine neue fällig, während du die App nutzt; ist das Gateway nicht erreichbar, wird höchstens einmal am Tag erneut versucht. Das Gateway führt die Lizenzaktion bei Lemon Squeezy aus und gibt eine signierte, an dein Gerät gebundene Lizenzbestätigung zurück.",
+          "Lizenzaktivierung und Demo: Wenn du die Demo startest, eine Lizenz aktivierst oder deaktivierst oder die App sie erneut prüft, kontaktiert die App das Katsumii-Lizenzgateway unter license.katsumii.com. Bei Lite und Professional wird drei Tage nach der letzten erfolgreichen Prüfung eine neue fällig, während du die App nutzt; ist das Gateway nicht erreichbar, wird höchstens einmal am Tag erneut versucht. Das Gateway führt die Lizenzaktion bei Dodo Payments aus und gibt eine signierte, an dein Gerät gebundene Lizenzbestätigung zurück.",
           "Dabei werden der Lizenzschlüssel (nicht bei der Demo), der Aktivierungsstatus, eine Kennung und ein Name deiner Installation, eine pseudonyme Gerätekennung, die die App aus einer Rechnerkennung deines Betriebssystems und dem Installationsordner ableitet, sowie technische Verbindungsdaten (IP-Adresse, Zeitpunkt) verarbeitet. Die Gerätekennung bindet die Lizenz an dein Gerät und stellt sicher, dass die Demo pro Gerät nur einmal vergeben wird. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. f DSGVO (Missbrauchsschutz). Trading-Daten, Journalinhalte oder Screenshots werden nicht übertragen. Eine bezahlte Lizenz bleibt nach der letzten erfolgreichen Prüfung bis zu sieben Tage offline nutzbar; die Demo endet nach 21 Tagen.",
           "Update-Prüfung: Die App kann prüfen, ob eine neuere Version verfügbar ist. Die Prüfung ist standardmäßig ausgeschaltet und läuft nur, wenn du sie selbst auslöst oder die automatische Prüfung aktivierst. Dabei wird eine statische Datei von www.katsumii.com abgerufen; deine installierte Version wird nicht übertragen, der Vergleich findet auf deinem Gerät statt. Der Server erhält nur technische Verbindungsdaten (IP-Adresse, Zeitpunkt, die allgemeine Kennung „Katsumii-Desktop“). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO für eine von dir ausgelöste Prüfung und deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) für die automatische Prüfung, die du jederzeit abschalten kannst.",
           "Über die in diesem und im folgenden Abschnitt beschriebenen Funktionen hinaus sendet die App keine Telemetrie-, Nutzungs- oder Absturzdaten an uns oder Dritte."
@@ -2721,7 +2721,7 @@
       {
         "title": "12. Empfänger und Auftragsverarbeiter",
         "paragraphs": [
-          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting der Website und der Update-Datei) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Lemon Squeezy handelt als eigenständiger Verantwortlicher, und unser Lizenzgateway gibt dorthin nur die für deine Lizenz nötigen Daten weiter. Nutzt du Wechselkurse oder eine Broker-Anbindung, kontaktiert dein Gerät den jeweiligen Anbieter direkt.",
+          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting der Website und der Update-Datei) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Dodo Payments handelt als eigenständiger Verantwortlicher, und unser Lizenzgateway gibt dorthin nur die für deine Lizenz nötigen Daten weiter. Nutzt du Wechselkurse oder eine Broker-Anbindung, kontaktiert dein Gerät den jeweiligen Anbieter direkt.",
           "Eine darüber hinausgehende Weitergabe personenbezogener Daten findet nicht statt, es sei denn, wir sind gesetzlich dazu verpflichtet (z. B. gegenüber Behörden) oder sie ist zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich."
         ]
       },
@@ -2766,7 +2766,7 @@
         "paragraphs": [
           "Für Nutzer in den USA, insbesondere in Kalifornien (CCPA/CPRA) und anderen Bundesstaaten mit Datenschutzgesetzen, gilt ergänzend:",
           "Wir verkaufen keine personenbezogenen Daten und geben sie nicht für kontextübergreifende verhaltensbasierte Werbung weiter (kein Sale und kein Sharing im Sinne des CCPA/CPRA). Wir nutzen keine sensiblen personenbezogenen Daten und treffen keine automatisierten Entscheidungen mit Rechtswirkung.",
-          "Verarbeitete Kategorien: Identifikatoren (Name, E-Mail-Adresse, Gerätekennung, IP-Adresse bei Lizenzprüfungen), kommerzielle Informationen (Kauf- und Lizenzdaten über Lemon Squeezy) und Internet-Aktivität (ausschließlich aggregierte, anonymisierte Website-Statistiken). Quellen sind deine eigenen Angaben, die Lizenzprüfungen der App und der automatische Websitebesuch; Zwecke und Empfänger sind in dieser Erklärung beschrieben.",
+          "Verarbeitete Kategorien: Identifikatoren (Name, E-Mail-Adresse, Gerätekennung, IP-Adresse bei Lizenzprüfungen), kommerzielle Informationen (Kauf- und Lizenzdaten über Dodo Payments) und Internet-Aktivität (ausschließlich aggregierte, anonymisierte Website-Statistiken). Quellen sind deine eigenen Angaben, die Lizenzprüfungen der App und der automatische Websitebesuch; Zwecke und Empfänger sind in dieser Erklärung beschrieben.",
           "Je nach Bundesstaat hast du das Recht auf Auskunft, Löschung und Korrektur deiner Daten sowie auf diskriminierungsfreie Behandlung bei Ausübung dieser Rechte. Wir beantworten entsprechende Anfragen an info@katsumii.com auch dann, wenn die gesetzlichen Schwellenwerte auf uns nicht anwendbar sein sollten.",
           "Da wir keine Daten verkaufen oder teilen und kein Tracking einsetzen, führen Browser-Signale wie Global Privacy Control oder Do Not Track zu keiner abweichenden Verarbeitung — die damit verbundenen Opt-outs sind bei uns bereits der Standard."
         ]
@@ -2877,7 +2877,7 @@
         "title": "2. Geltungsbereich",
         "paragraphs": [
           "Im Geltungsbereich sind die Katsumii-Desktop-App und katsumii.com.",
-          "Nicht im Geltungsbereich sind die Systeme von Lemon Squeezy und der angebundenen Broker. Melde Funde dort bitte direkt beim jeweiligen Anbieter."
+          "Nicht im Geltungsbereich sind die Systeme von Dodo Payments und der angebundenen Broker. Melde Funde dort bitte direkt beim jeweiligen Anbieter."
         ]
       }
     ]

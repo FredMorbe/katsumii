@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.26.1",
+    "date": "2026-12-14",
+    "title": "Checkout moves to Dodo Payments",
+    "changes": [
+      "Sales and license keys run through Dodo Payments instead of Lemon Squeezy: checkout steps, terms, privacy policy and security page updated"
+    ]
+  },
+  {
     "version": "0.26.0",
     "date": "2026-12-14",
     "title": "New prices, download and changelog pages, updated privacy policy",
