@@ -99,7 +99,7 @@
         "清晰。"
       ],
       "sub": "市場不會記得你的交易，Katsumii 會——每一條規則、每一次回撤、每一個模式，都存在你自己的電腦裡，別無他處。",
-      "ownership": "一次買斷，19 美元起。永久屬於你。",
+      "ownership": "一次買斷，19.99 美元起。永久屬於你。",
       "ctaPrimary": "即將開放下載",
       "ctaSecondary": "看看實際運作",
       "scroll": "向下捲動"
@@ -1801,7 +1801,7 @@
       },
       "light": {
         "name": "Lite",
-        "price": "$19",
+        "price": "$19.99",
         "priceNote": "一次性",
         "seats": "3",
         "seatsLabel": "使用中帳戶",
@@ -1823,7 +1823,7 @@
       },
       "professional": {
         "name": "Professional",
-        "price": "$29",
+        "price": "$29.99",
         "priceNote": "一次性",
         "seats": "無限",
         "seatsLabel": "帳戶",

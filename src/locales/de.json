@@ -99,7 +99,7 @@
         "Klarheit."
       ],
       "sub": "Der Markt erinnert sich nicht an deine Trades. Katsumii schon — jede Regel, jeder Drawdown, jedes Muster, gespeichert auf deinem Rechner und nirgendwo sonst.",
-      "ownership": "Einmal kaufen, ab 19 $. Für immer deins.",
+      "ownership": "Einmal kaufen, ab 19,99 $. Für immer deins.",
       "ctaPrimary": "Download bald verfügbar",
       "ctaSecondary": "Sieh es in Aktion",
       "scroll": "scrollen"
@@ -1801,7 +1801,7 @@
       },
       "light": {
         "name": "Lite",
-        "price": "$19",
+        "price": "$19.99",
         "priceNote": "einmalig",
         "seats": "3",
         "seatsLabel": "aktive Konten",
@@ -1823,7 +1823,7 @@
       },
       "professional": {
         "name": "Professional",
-        "price": "$29",
+        "price": "$29.99",
         "priceNote": "einmalig",
         "seats": "Unbegrenzt",
         "seatsLabel": "Konten",

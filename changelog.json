@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.26.3",
+    "date": "2026-12-14",
+    "title": "Lite $19.99, Professional $29.99",
+    "changes": [
+      "Lite is now $19.99 and Professional $29.99, one-time and including tax"
+    ]
+  },
+  {
     "version": "0.26.2",
     "date": "2026-12-14",
     "title": "Privacy policy: device identifier described precisely",

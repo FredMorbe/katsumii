@@ -99,7 +99,7 @@
         "clarity."
       ],
       "sub": "The market doesn't remember your trades. Katsumii does — every rule, every drawdown, every pattern, stored on your computer and nowhere else.",
-      "ownership": "Buy it once, from $19. Yours forever.",
+      "ownership": "Buy it once, from $19.99. Yours forever.",
       "ctaPrimary": "Download coming soon",
       "ctaSecondary": "See it in action",
       "scroll": "scroll"
@@ -1801,7 +1801,7 @@
       },
       "light": {
         "name": "Lite",
-        "price": "$19",
+        "price": "$19.99",
         "priceNote": "one-time",
         "seats": "3",
         "seatsLabel": "active accounts",
@@ -1823,7 +1823,7 @@
       },
       "professional": {
         "name": "Professional",
-        "price": "$29",
+        "price": "$29.99",
         "priceNote": "one-time",
         "seats": "Unlimited",
         "seatsLabel": "accounts",
