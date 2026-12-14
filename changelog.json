@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.26.2",
+    "date": "2026-12-14",
+    "title": "Privacy policy: device identifier described precisely",
+    "changes": [
+      "The device identifier is derived from the machine identifier and the data folder, and its first eight characters are part of the installation name recorded at Dodo Payments"
+    ]
+  },
+  {
     "version": "0.26.1",
     "date": "2026-12-14",
     "title": "Checkout moves to Dodo Payments",
