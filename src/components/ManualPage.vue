@@ -28,7 +28,7 @@
           {{ t('manualPage.nav.overview') }}
         </button>
 
-        <nav class="v6man-topics" :aria-label="t('manualPage.nav.overview')">
+        <nav class="v6man-topics" lang="en" :aria-label="t('manualPage.nav.overview')">
           <div v-for="(topic, ti) in visibleTopics" :key="topic.id" class="v6man-topic">
             <button
               type="button"
@@ -38,7 +38,7 @@
               @click="selectTopic(topic); sidebarOpen = false"
             >
               <span class="v6man-idx">{{ pad(topicIndex(topic) + 1) }}</span>
-              <span>{{ t(topic.titleKey) }}</span>
+              <span>{{ topic.title }}</span>
               <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" :class="{ open: isExpanded(topic) }" aria-hidden="true">
                 <path d="m3 4.5 3 3 3-3" />
               </svg>
@@ -51,7 +51,7 @@
                 :class="{ active: activeArticle?.id === article.id && activeTopic?.id === topic.id }"
                 @click="selectTopic(topic, article); sidebarOpen = false"
               >
-                {{ t(article.titleKey) }}
+                {{ article.title }}
               </button>
             </div>
           </div>
@@ -61,6 +61,7 @@
 
       <!-- CONTENT -->
       <div class="v6man-content">
+        <p v-if="locale !== 'en'" class="v6man-langnote">{{ t('manualPage.englishOnly') }}</p>
         <!-- OVERVIEW -->
         <template v-if="!activeTopic">
           <section :key="'overview'" class="v6man-view">
@@ -68,7 +69,7 @@
             <h1 class="v6-h1 v6man-title">{{ t('manualPage.hero.heading') }}<b class="v6-dot">.</b></h1>
             <p class="v6man-sub">{{ t('manualPage.hero.description') }}</p>
 
-            <div class="v6man-cards">
+            <div class="v6man-cards" lang="en">
               <button
                 v-for="(topic, ti) in TOPICS"
                 :key="topic.id"
@@ -77,8 +78,8 @@
                 @click="selectTopic(topic)"
               >
                 <span class="v6man-idx">{{ pad(ti + 1) }}</span>
-                <h2>{{ t(topic.titleKey) }}</h2>
-                <p>{{ t(topic.descriptionKey) }}</p>
+                <h2>{{ topic.title }}</h2>
+                <p>{{ topic.description }}</p>
                 <span class="v6man-card-foot">
                   <span>{{ topic.articles.length }} {{ topic.articles.length === 1 ? t('manualPage.article') : t('manualPage.articles') }}</span>
                   <span aria-hidden="true">→</span>
@@ -94,18 +95,51 @@
             <nav class="v6man-crumb" :aria-label="t('manualPage.aria.breadcrumb')">
               <button type="button" @click="goOverview">{{ t('manualPage.nav.overview') }}</button>
               <span aria-hidden="true">/</span>
-              <button type="button" @click="selectTopic(activeTopic)">{{ t(activeTopic.titleKey) }}</button>
+              <button type="button" @click="selectTopic(activeTopic)">{{ activeTopic.title }}</button>
               <template v-if="activeArticle">
                 <span aria-hidden="true">/</span>
-                <span class="v6man-crumb-here" aria-current="page">{{ t(activeArticle.titleKey) }}</span>
+                <span class="v6man-crumb-here" aria-current="page">{{ activeArticle.title }}</span>
               </template>
             </nav>
 
-            <article v-if="activeArticle">
-              <p class="v6-eyebrow"><i></i>{{ t(activeTopic.titleKey) }} — {{ pad(currentIndex + 1) }} / {{ pad(activeTopic.articles.length) }}</p>
-              <h1 class="v6-h2 v6man-article-title">{{ t(activeArticle.titleKey) }}</h1>
+            <article v-if="activeArticle" lang="en">
+              <p class="v6-eyebrow"><i></i>{{ activeTopic.title }} — {{ pad(currentIndex + 1) }} / {{ pad(activeTopic.articles.length) }}</p>
+              <h1 class="v6-h2 v6man-article-title">{{ activeArticle.title }}</h1>
               <div class="v6man-body">
-                <p v-for="(para, i) in articleContent" :key="i">{{ para }}</p>
+                <template v-for="(block, i) in activeArticle.body" :key="i">
+                  <p v-if="typeof block === 'string'">
+                    <component :is="part.strong ? 'strong' : 'span'" v-for="(part, j) in parts(block)" :key="j">{{ part.text }}</component>
+                  </p>
+                  <h2 v-else-if="block.h">{{ block.h }}</h2>
+                  <component :is="block.ol ? 'ol' : 'ul'" v-else-if="block.ul || block.ol">
+                    <li v-for="(item, k) in block.ul || block.ol" :key="k">
+                      <component :is="part.strong ? 'strong' : 'span'" v-for="(part, j) in parts(item)" :key="j">{{ part.text }}</component>
+                    </li>
+                  </component>
+                  <aside v-else-if="block.note">{{ block.note }}</aside>
+                  <figure v-else-if="block.img">
+                    <img
+                      v-zoom
+                      :src="media(`Screenshots/opt/manual/${block.img}`, 'webp')"
+                      :alt="block.alt"
+                      width="1600" height="1000"
+                      loading="lazy" decoding="async"
+                    />
+                    <figcaption>{{ block.alt }}</figcaption>
+                  </figure>
+                  <figure v-else-if="block.video">
+                    <video
+                      :key="media(`Videos/manual/${block.video}`, 'mp4')"
+                      :src="media(`Videos/manual/${block.video}`, 'mp4')"
+                      :poster="media(`Videos/manual/${block.video}`, 'webp')"
+                      :autoplay="autoplay"
+                      :aria-label="block.alt"
+                      width="1360" height="850"
+                      loop muted playsinline controls preload="metadata"
+                    ></video>
+                    <figcaption>{{ block.alt }}</figcaption>
+                  </figure>
+                </template>
               </div>
             </article>
 
@@ -113,14 +147,14 @@
             <nav class="v6man-pager" :aria-label="t('manualPage.aria.articleNav')">
               <button v-if="prevArticle" type="button" @click="selectTopic(activeTopic, prevArticle)">
                 <span class="v6man-pager-label"><span aria-hidden="true">←</span> {{ t('manualPage.prev') }}</span>
-                <span class="v6man-pager-title">{{ t(prevArticle.titleKey) }}</span>
+                <span class="v6man-pager-title">{{ prevArticle.title }}</span>
               </button>
               <button v-else type="button" class="v6man-pager-home" @click="goOverview">
                 <span class="v6man-pager-label"><span aria-hidden="true">←</span> {{ t('manualPage.backToOverview') }}</span>
               </button>
               <button v-if="nextArticle" type="button" class="v6man-pager-next" @click="selectTopic(activeTopic, nextArticle)">
                 <span class="v6man-pager-label">{{ t('manualPage.next') }} <span aria-hidden="true">→</span></span>
-                <span class="v6man-pager-title">{{ t(nextArticle.titleKey) }}</span>
+                <span class="v6man-pager-title">{{ nextArticle.title }}</span>
               </button>
             </nav>
           </section>
@@ -142,75 +176,29 @@
 </template>
 
 <script setup>
-import { computed, onBeforeUnmount, onMounted, ref } from "vue"
+import { computed, inject, onBeforeUnmount, onMounted, ref } from "vue"
 import { useI18n } from "vue-i18n"
 import { useConsent } from "../composables/useConsent.js"
+import TOPICS from "../data/manualEn.js"
 
-const { t, tm } = useI18n()
+const { t, locale } = useI18n()
 const { bannerVisible } = useConsent()
+const isDark = inject("isDark")
 
-const TOPICS = [
-  {
-    id: "getting-started",
-    titleKey: "manualPage.topics.gettingStarted.title",
-    descriptionKey: "manualPage.topics.gettingStarted.description",
-    articles: [
-      { id: "installation", titleKey: "manualPage.topics.gettingStarted.articles.installation.title", contentKey: "manualPage.topics.gettingStarted.articles.installation.content" },
-      { id: "first-launch",  titleKey: "manualPage.topics.gettingStarted.articles.firstLaunch.title",  contentKey: "manualPage.topics.gettingStarted.articles.firstLaunch.content" },
-      { id: "setup",         titleKey: "manualPage.topics.gettingStarted.articles.setup.title",         contentKey: "manualPage.topics.gettingStarted.articles.setup.content" },
-    ],
-  },
-  {
-    id: "journal",
-    titleKey: "manualPage.topics.journal.title",
-    descriptionKey: "manualPage.topics.journal.description",
-    articles: [
-      { id: "logging",      titleKey: "manualPage.topics.journal.articles.logging.title",      contentKey: "manualPage.topics.journal.articles.logging.content" },
-      { id: "screenshots",  titleKey: "manualPage.topics.journal.articles.screenshots.title",  contentKey: "manualPage.topics.journal.articles.screenshots.content" },
-      { id: "tags",         titleKey: "manualPage.topics.journal.articles.tags.title",         contentKey: "manualPage.topics.journal.articles.tags.content" },
-      { id: "notes",        titleKey: "manualPage.topics.journal.articles.notes.title",        contentKey: "manualPage.topics.journal.articles.notes.content" },
-    ],
-  },
-  {
-    id: "accounts",
-    titleKey: "manualPage.topics.accounts.title",
-    descriptionKey: "manualPage.topics.accounts.description",
-    articles: [
-      { id: "add-account", titleKey: "manualPage.topics.accounts.articles.addAccount.title", contentKey: "manualPage.topics.accounts.articles.addAccount.content" },
-      { id: "prop-rules",  titleKey: "manualPage.topics.accounts.articles.propRules.title",  contentKey: "manualPage.topics.accounts.articles.propRules.content" },
-      { id: "progress",    titleKey: "manualPage.topics.accounts.articles.progress.title",   contentKey: "manualPage.topics.accounts.articles.progress.content" },
-    ],
-  },
-  {
-    id: "analytics",
-    titleKey: "manualPage.topics.analytics.title",
-    descriptionKey: "manualPage.topics.analytics.description",
-    articles: [
-      { id: "dashboard",   titleKey: "manualPage.topics.analytics.articles.dashboard.title",  contentKey: "manualPage.topics.analytics.articles.dashboard.content" },
-      { id: "setup-stats", titleKey: "manualPage.topics.analytics.articles.setupStats.title", contentKey: "manualPage.topics.analytics.articles.setupStats.content" },
-      { id: "consistency", titleKey: "manualPage.topics.analytics.articles.consistency.title",contentKey: "manualPage.topics.analytics.articles.consistency.content" },
-    ],
-  },
-  {
-    id: "calendar",
-    titleKey: "manualPage.topics.calendar.title",
-    descriptionKey: "manualPage.topics.calendar.description",
-    articles: [
-      { id: "navigation", titleKey: "manualPage.topics.calendar.articles.navigation.title", contentKey: "manualPage.topics.calendar.articles.navigation.content" },
-      { id: "patterns",   titleKey: "manualPage.topics.calendar.articles.patterns.title",   contentKey: "manualPage.topics.calendar.articles.patterns.content" },
-    ],
-  },
-  {
-    id: "settings",
-    titleKey: "manualPage.topics.settings.title",
-    descriptionKey: "manualPage.topics.settings.description",
-    articles: [
-      { id: "general", titleKey: "manualPage.topics.settings.articles.general.title", contentKey: "manualPage.topics.settings.articles.general.content" },
-      { id: "alerts",  titleKey: "manualPage.topics.settings.articles.alerts.title",  contentKey: "manualPage.topics.settings.articles.alerts.content" },
-      { id: "backup",  titleKey: "manualPage.topics.settings.articles.backup.title",  contentKey: "manualPage.topics.settings.articles.backup.content" },
-    ],
-  },
-]
+/* screenshots and clips exist once per theme: name_d / name_l */
+const media = (path, ext) => `${import.meta.env.BASE_URL}${path}_${isDark.value ? "d" : "l"}.${ext}`
+const autoplay = !window.matchMedia("(prefers-reduced-motion: reduce)").matches
+
+/* "a **label** b" → plain and bold runs */
+const parts = (text) => text.split("**").map((run, i) => ({ text: run, strong: i % 2 === 1 }))
+
+const blockText = (block) => {
+  if (typeof block === "string") return block
+  return [block.h, block.note, block.alt, ...(block.ul || []), ...(block.ol || [])].filter(Boolean).join(" ")
+}
+const searchIndex = new Map(TOPICS.flatMap((topic) => topic.articles.map((article) =>
+  [article, [article.title, ...article.body.map(blockText)].join(" ").replaceAll("**", "").toLowerCase()],
+)))
 
 // ---------- State ----------
 const rootEl = ref(null)
@@ -233,11 +221,11 @@ const articleViewKey = computed(() => `${activeTopic.value?.id}:${activeArticle.
 // ---------- Search (sidebar) ----------
 const query = computed(() => searchQuery.value.trim().toLowerCase())
 
-const topicMatches = (topic) => t(topic.titleKey).toLowerCase().includes(query.value)
+const topicMatches = (topic) => topic.title.toLowerCase().includes(query.value)
 
 const matchingArticles = (topic) => {
   if (!query.value || topicMatches(topic)) return topic.articles
-  return topic.articles.filter((a) => t(a.titleKey).toLowerCase().includes(query.value))
+  return topic.articles.filter((a) => searchIndex.get(a).includes(query.value))
 }
 
 const visibleTopics = computed(() => {
@@ -249,12 +237,6 @@ const visibleTopics = computed(() => {
 const isExpanded = (topic) => activeTopic.value?.id === topic.id || (!!query.value && matchingArticles(topic).length > 0)
 
 // ---------- Article context ----------
-const articleContent = computed(() => {
-  if (!activeArticle.value) return []
-  const raw = tm(activeArticle.value.contentKey)
-  return Array.isArray(raw) ? raw : []
-})
-
 const currentIndex = computed(() =>
   (activeTopic.value?.articles ?? []).findIndex((a) => a.id === activeArticle.value?.id)
 )
@@ -561,14 +543,60 @@ onBeforeUnmount(() => {
 .v6man-crumb button:hover { color: var(--v6-gold-hi); }
 .v6man-crumb-here { color: var(--v6-gold); }
 .v6man-article-title { margin: 1.2rem 0 0; }
-.v6man-body { margin-top: 2rem; max-width: 44rem; }
-.v6man-body p {
+.v6man-body { margin-top: 2rem; max-width: 60rem; }
+.v6man-body p,
+.v6man-body ul,
+.v6man-body ol,
+.v6man-body aside {
+  max-width: 44rem;
   margin: 0 0 1.2rem;
   color: var(--v6-muted);
   font-size: 1rem;
   line-height: 1.75;
 }
-.v6man-body p:first-child { color: var(--v6-ink); }
+.v6man-body > p:first-child { color: var(--v6-ink); }
+.v6man-body strong { color: var(--v6-ink); font-weight: 600; }
+.v6man-body h2 {
+  margin: 2.2rem 0 0.8rem;
+  font-family: var(--v6-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--v6-ink);
+}
+.v6man-body ul,
+.v6man-body ol { padding-left: 1.3rem; }
+.v6man-body ul { list-style: disc; }
+.v6man-body ol { list-style: decimal; }
+.v6man-body li { margin-bottom: 0.45rem; }
+.v6man-body li::marker { color: var(--v6-gold); }
+.v6man-body aside {
+  padding: 0.8rem 1.1rem;
+  border-left: 2px solid var(--v6-gold);
+  background: var(--v6-panel);
+  font-size: 0.92rem;
+}
+.v6man-body figure { margin: 1.8rem 0 2rem; }
+.v6man-body img,
+.v6man-body video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--v6-line);
+  border-radius: 12px;
+}
+.v6man-body figcaption {
+  margin-top: 0.6rem;
+  font-family: var(--v6-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--v6-faint);
+}
+.v6man-langnote {
+  margin: 0 0 1.6rem;
+  font-size: 0.85rem;
+  color: var(--v6-faint);
+}
 
 /* prev / next */
 .v6man-pager {
@@ -578,7 +606,7 @@ onBeforeUnmount(() => {
   margin-top: 3.2rem;
   padding-top: 1.6rem;
   border-top: 1px solid var(--v6-line);
-  max-width: 44rem;
+  max-width: 60rem;
 }
 .v6man-pager button {
   display: flex;

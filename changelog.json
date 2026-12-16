@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.27.0",
+    "date": "2026-12-16",
+    "title": "The manual",
+    "changes": [
+      "The manual is complete: 46 articles in 11 topics with screenshots and short clips of the app, in light and dark",
+      "Its search now covers the article text; the manual is in English for now"
+    ]
+  },
+  {
     "version": "0.26.3",
     "date": "2026-12-14",
     "title": "Lite $19.99, Professional $29.99",
