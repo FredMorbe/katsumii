@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from "vue-router"
 import { SUPPORTED_LOCALES, localeFromPath, localizedPathForRoute, preferredLocale, rewriteLegacyLocalePath, routePath } from "./utils/routes.js"
 import { productByKey } from "./utils/products.js"
+import { loadManual } from "./data/manual.js"
 
 const FaqPage = () => import("./components/FaqPage.vue")
 const ImpressumPage = () => import("./components/ImpressumPage.vue")
@@ -78,7 +79,11 @@ const router = createRouter({
     withLocale("/analytics-reviews", AnalyticsReviewsPage, { titleKey: "common.pageTitles.analyticsReviews", descriptionKey: "common.pageDescriptions.analyticsReviews" }),
     withLocale("/local-offline", LocalOfflinePage, { titleKey: "common.pageTitles.localOffline", descriptionKey: "common.pageDescriptions.localOffline", v6DimBg: true }),
     withLocale("/pricing",   PricingPage,   { titleKey: "common.pageTitles.pricing",   descriptionKey: "common.pageDescriptions.pricing", v6DimBg: true }),
-    withLocale("/manual",    ManualPage,    { titleKey: "common.pageTitles.manual",    descriptionKey: "common.pageDescriptions.manual", v6NoBg: true }),
+    {
+      ...withLocale("/manual", ManualPage,  { titleKey: "common.pageTitles.manual",    descriptionKey: "common.pageDescriptions.manual", v6NoBg: true }),
+      /* no return value: anything returned from a guard is read as a redirect */
+      beforeEnter: async (to) => { await loadManual(to.params.locale) },
+    },
     withLocale("/faq",       FaqPage,       { titleKey: "common.pageTitles.faq",       descriptionKey: "common.pageDescriptions.faq", v6DimBg: true }),
     withLocale("/contact",   ContactPage,   { titleKey: "common.pageTitles.contact",   descriptionKey: "common.pageDescriptions.contact", v6DimBg: true }),
     withLocale("/bugreport", BugReportPage, { titleKey: "common.pageTitles.bugreport", descriptionKey: "common.pageDescriptions.bugreport", robots: "noindex, follow", v6DimBg: true }),

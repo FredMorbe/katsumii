@@ -1,5 +1,5 @@
-/* The manual (English only so far). Rendered by components/ManualPage.vue, which is
-   lazy-loaded by the router, so this text is not part of the main bundle.
+/* English manual, the reference for manualDe.js and manualZht.js. Rendered by
+   components/ManualPage.vue; data/manual.js loads only the visitor's language.
 
    Block types inside `body`:
      "text"                         paragraph (**bold** marks interface labels)

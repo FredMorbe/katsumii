@@ -1,5 +1,14 @@
 [
   {
+    "version": "0.28.0",
+    "date": "2026-12-16",
+    "title": "The manual in German and Traditional Chinese",
+    "changes": [
+      "The manual is now available in German and Traditional Chinese, with the interface labels as they appear in the app; screenshots and clips show the English interface",
+      "Only the visitor's language is downloaded, and switching the language keeps the open article"
+    ]
+  },
+  {
     "version": "0.27.0",
     "date": "2026-12-16",
     "title": "The manual",

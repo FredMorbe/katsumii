@@ -28,7 +28,7 @@
           {{ t('manualPage.nav.overview') }}
         </button>
 
-        <nav class="v6man-topics" lang="en" :aria-label="t('manualPage.nav.overview')">
+        <nav class="v6man-topics" :aria-label="t('manualPage.nav.overview')">
           <div v-for="(topic, ti) in visibleTopics" :key="topic.id" class="v6man-topic">
             <button
               type="button"
@@ -61,7 +61,6 @@
 
       <!-- CONTENT -->
       <div class="v6man-content">
-        <p v-if="locale !== 'en'" class="v6man-langnote">{{ t('manualPage.englishOnly') }}</p>
         <!-- OVERVIEW -->
         <template v-if="!activeTopic">
           <section :key="'overview'" class="v6man-view">
@@ -69,9 +68,9 @@
             <h1 class="v6-h1 v6man-title">{{ t('manualPage.hero.heading') }}<b class="v6-dot">.</b></h1>
             <p class="v6man-sub">{{ t('manualPage.hero.description') }}</p>
 
-            <div class="v6man-cards" lang="en">
+            <div class="v6man-cards">
               <button
-                v-for="(topic, ti) in TOPICS"
+                v-for="(topic, ti) in topics"
                 :key="topic.id"
                 type="button"
                 class="v6man-card"
@@ -102,7 +101,7 @@
               </template>
             </nav>
 
-            <article v-if="activeArticle" lang="en">
+            <article v-if="activeArticle">
               <p class="v6-eyebrow"><i></i>{{ activeTopic.title }} — {{ pad(currentIndex + 1) }} / {{ pad(activeTopic.articles.length) }}</p>
               <h1 class="v6-h2 v6man-article-title">{{ activeArticle.title }}</h1>
               <div class="v6man-body">
@@ -176,10 +175,10 @@
 </template>
 
 <script setup>
-import { computed, inject, onBeforeUnmount, onMounted, ref } from "vue"
+import { computed, inject, onBeforeUnmount, onMounted, ref, shallowRef, watch } from "vue"
 import { useI18n } from "vue-i18n"
 import { useConsent } from "../composables/useConsent.js"
-import TOPICS from "../data/manualEn.js"
+import { loadManual, loadedManual } from "../data/manual.js"
 
 const { t, locale } = useI18n()
 const { bannerVisible } = useConsent()
@@ -196,14 +195,24 @@ const blockText = (block) => {
   if (typeof block === "string") return block
   return [block.h, block.note, block.alt, ...(block.ul || []), ...(block.ol || [])].filter(Boolean).join(" ")
 }
-const searchIndex = new Map(TOPICS.flatMap((topic) => topic.articles.map((article) =>
+
+// ---------- Content (one file per locale) ----------
+const topics = shallowRef(loadedManual(locale.value) ?? [])
+const searchIndex = computed(() => new Map(topics.value.flatMap((topic) => topic.articles.map((article) =>
   [article, [article.title, ...article.body.map(blockText)].join(" ").replaceAll("**", "").toLowerCase()],
-)))
+))))
 
 // ---------- State ----------
+/* ids, not objects: they stay valid when the language — and with it the content — changes */
+const deepLink = new URLSearchParams(window.location.search)
 const rootEl = ref(null)
-const activeTopic = ref(null)
-const activeArticle = ref(null)
+const activeTopicId = ref(deepLink.get("topic"))
+const activeArticleId = ref(deepLink.get("article"))
+const activeTopic = computed(() => topics.value.find((tp) => tp.id === activeTopicId.value) ?? null)
+const activeArticle = computed(() => {
+  const list = activeTopic.value?.articles
+  return list ? list.find((a) => a.id === activeArticleId.value) ?? list[0] : null
+})
 const sidebarOpen = ref(false)
 const searchQuery = ref("")
 
@@ -215,7 +224,7 @@ const fabHidden = computed(() => footerVisible.value || bannerVisible.value)
 let footerObserver = null
 
 const pad = (n) => String(n).padStart(2, "0")
-const topicIndex = (topic) => TOPICS.findIndex((tp) => tp.id === topic.id)
+const topicIndex = (topic) => topics.value.findIndex((tp) => tp.id === topic.id)
 const articleViewKey = computed(() => `${activeTopic.value?.id}:${activeArticle.value?.id}`)
 
 // ---------- Search (sidebar) ----------
@@ -225,12 +234,12 @@ const topicMatches = (topic) => topic.title.toLowerCase().includes(query.value)
 
 const matchingArticles = (topic) => {
   if (!query.value || topicMatches(topic)) return topic.articles
-  return topic.articles.filter((a) => searchIndex.get(a).includes(query.value))
+  return topic.articles.filter((a) => searchIndex.value.get(a).includes(query.value))
 }
 
 const visibleTopics = computed(() => {
-  if (!query.value) return TOPICS
-  return TOPICS.filter((tp) => topicMatches(tp) || matchingArticles(tp).length > 0)
+  if (!query.value) return topics.value
+  return topics.value.filter((tp) => topicMatches(tp) || matchingArticles(tp).length > 0)
 })
 
 /* topics expand when active or while a search narrows them down */
@@ -267,18 +276,27 @@ const syncUrl = () => {
 }
 
 const selectTopic = (topic, article) => {
-  activeTopic.value = topic
-  activeArticle.value = article || topic.articles[0]
+  activeTopicId.value = topic.id
+  activeArticleId.value = (article || topic.articles[0]).id
   syncUrl()
   window.scrollTo({ top: 0, behavior: "smooth" })
 }
 
 const goOverview = () => {
-  activeTopic.value = null
-  activeArticle.value = null
+  activeTopicId.value = null
+  activeArticleId.value = null
   syncUrl()
   window.scrollTo({ top: 0, behavior: "smooth" })
 }
+
+// ---------- Language switch ----------
+let unmounted = false
+watch(locale, async (lang) => {
+  const content = await loadManual(lang)
+  if (unmounted || lang !== locale.value) return
+  topics.value = content
+  syncUrl() // the switcher navigates with the router's query, which misses the article
+})
 
 // ---------- Keyboard: ← / → between articles ----------
 const onKeydown = (e) => {
@@ -290,12 +308,6 @@ const onKeydown = (e) => {
 }
 
 onMounted(() => {
-  const params = new URLSearchParams(window.location.search)
-  const found = TOPICS.find((tp) => tp.id === params.get("topic"))
-  if (found) {
-    activeTopic.value = found
-    activeArticle.value = found.articles.find((a) => a.id === params.get("article")) || found.articles[0]
-  }
   window.addEventListener("keydown", onKeydown)
 
   /* the footer lives in V6Shell, one level above this page */
@@ -307,6 +319,7 @@ onMounted(() => {
 })
 
 onBeforeUnmount(() => {
+  unmounted = true
   window.removeEventListener("keydown", onKeydown)
   footerObserver?.disconnect()
 })
@@ -590,11 +603,6 @@ onBeforeUnmount(() => {
   font-size: 0.62rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--v6-faint);
-}
-.v6man-langnote {
-  margin: 0 0 1.6rem;
-  font-size: 0.85rem;
   color: var(--v6-faint);
 }
 
