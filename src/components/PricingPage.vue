@@ -211,10 +211,12 @@ const sysreqRequirements = computed(() => list("sysreq.requirements.items"))
 
 /* {exe} / {dmg} mark the two spots that render as <code> inside the copy */
 const CODE_TOKENS = { exe: ".exe", dmg: ".dmg" }
+/* rt() fills {…} itself and would drop them, so hand each one back unchanged */
+const CODE_PLACEHOLDERS = { exe: "{exe}", dmg: "{dmg}" }
 const onboardingSteps = computed(() =>
   (tm("pricingPage.onboarding.steps") || []).map((step) => ({
     title: rt(step.title),
-    parts: rt(step.copy)
+    parts: rt(step.copy, CODE_PLACEHOLDERS)
       .split(/(\{exe\}|\{dmg\})/)
       .filter(Boolean)
       .map((text) => {

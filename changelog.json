@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.30.1",
+    "date": "2026-12-17",
+    "title": "Installer wording",
+    "changes": [
+      "The pricing page no longer calls the Windows installer signed"
+    ]
+  },
+  {
     "version": "0.30.0",
     "date": "2026-12-17",
     "title": "Download the demo",

@@ -1874,7 +1874,7 @@
       "steps": [
         {
           "title": "取得安裝程式",
-          "copy": "結帳由 Dodo Payments 處理。付款完成後，他們會用 Email 寄給你安裝程式的下載連結與授權金鑰；兩者也能在 Dodo Payments 客戶入口再次取得。Katsumii 本身沒有使用者帳號。Windows 安裝程式是已簽章的 {exe}；macOS 版日後推出。"
+          "copy": "結帳由 Dodo Payments 處理。付款完成後，他們會用 Email 寄給你安裝程式的下載連結與授權金鑰；兩者也能在 Dodo Payments 客戶入口再次取得。Katsumii 本身沒有使用者帳號。Windows 安裝程式是 {exe} 檔；macOS 版日後推出。"
         },
         {
           "title": "安裝並解鎖",

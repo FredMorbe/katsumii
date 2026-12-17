@@ -1874,7 +1874,7 @@
       "steps": [
         {
           "title": "Get the installer",
-          "copy": "Checkout runs on Dodo Payments. Once payment clears, they email you the installer download link and your license key; you can also get both again in the Dodo Payments customer portal. Katsumii itself has no user account. The Windows installer is a signed {exe}; a macOS version follows later."
+          "copy": "Checkout runs on Dodo Payments. Once payment clears, they email you the installer download link and your license key; you can also get both again in the Dodo Payments customer portal. Katsumii itself has no user account. The Windows installer is an {exe} file; a macOS version follows later."
         },
         {
           "title": "Install & unlock",

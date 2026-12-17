@@ -1874,7 +1874,7 @@
       "steps": [
         {
           "title": "Installer holen",
-          "copy": "Der Checkout läuft über Dodo Payments. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel; beides bekommst du auch erneut im Kundenportal von Dodo Payments. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine signierte {exe}; eine macOS-Version folgt später."
+          "copy": "Der Checkout läuft über Dodo Payments. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel; beides bekommst du auch erneut im Kundenportal von Dodo Payments. Katsumii selbst hat kein Benutzerkonto. Der Windows-Installer ist eine {exe}-Datei; eine macOS-Version folgt später."
         },
         {
           "title": "Installieren & freischalten",
