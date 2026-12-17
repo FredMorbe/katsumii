@@ -63,7 +63,7 @@
       "ariaNav": "Mobile Navigation",
       "featuresSub": "Übersicht"
     },
-    "comingSoon": "Bald verfügbar",
+    "cta": "Preise ansehen",
     "footer": {
       "product": "Produkt",
       "features": "Funktionen",
@@ -77,6 +77,7 @@
       "instagram": "Instagram",
       "privacy": "Datenschutz",
       "terms": "AGB",
+      "refunds": "Erstattungen",
       "imprint": "Impressum",
       "security": "Sicherheit",
       "tagline": "Trading-Journal",
@@ -100,7 +101,7 @@
       ],
       "sub": "Der Markt erinnert sich nicht an deine Trades. Katsumii schon — jede Regel, jeder Drawdown, jedes Muster, gespeichert auf deinem Rechner und nirgendwo sonst.",
       "ownership": "Einmal kaufen, ab 19,99 $. Für immer deins.",
-      "ctaPrimary": "Download bald verfügbar",
+      "ctaPrimary": "Preise ansehen",
       "ctaSecondary": "Sieh es in Aktion",
       "scroll": "scrollen"
     },
@@ -289,7 +290,7 @@
       "titleA": "Morgen öffnet der Markt.",
       "titleB": "Diesmal machst du Notizen.",
       "sub": "Ein Journal wirkt nur, wenn du es führst. Katsumii macht das Führen zum einfachsten Teil deines Tages.",
-      "primary": "Download bald verfügbar",
+      "primary": "Preise ansehen",
       "secondary": "Alle Funktionen ansehen"
     }
   },
@@ -323,17 +324,6 @@
       "title": "API-Zugang",
       "body": "API-Nutzung kann kostenpflichtig sein und hängt von deinem Broker ab. Katsumii arbeitet mit Broker-Integrationen nur, wenn du einen passenden API-Key hast."
     }
-  },
-  "previewNotice": {
-    "eyebrow": "Entwicklungsvorschau",
-    "ariaBrand": "Katsumii — offline trading journal",
-    "tagline": "offline trading journal",
-    "titleA": "Ein erster Blick auf",
-    "titleB": "das, was hier entsteht.",
-    "body1": "Du siehst eine frühe Entwicklungsvorschau, nicht das fertige Katsumii. Die Daten, Texte, Bilder und Screenshots auf dieser Website sind Platzhalter und entsprechen nicht dem finalen Katsumii Trading Journal.",
-    "body2": "Wenn dich die Neugier schon gepackt hat: Schau dich gern jetzt schon um.",
-    "button": "Vorschau erkunden",
-    "footnote": "Vorschau-Inhalte sind nicht final"
   },
   "modePages": {
     "ui": {
@@ -1873,8 +1863,7 @@
       "seeFeatures": "Alle Funktionen ansehen"
     },
     "launch": {
-      "free": "Zum Launch kostenlos",
-      "paid": "Ab Launch verfügbar"
+      "buy": "{name} kaufen"
     },
     "onboarding": {
       "eyebrow": "Vom Kauf zum ersten Trade",
@@ -2081,8 +2070,7 @@
       "welcome": "Willkommen - Katsumii",
       "bugreport": "Fehler melden - Katsumii",
       "sandbox": "Sandbox - Katsumii",
-      "notFound": "404 - Katsumii",
-      "mediacenter": "Midomii Mediacenter: Filme, Serien und Musik, in Entwicklung - Katsumii"
+      "notFound": "404 - Katsumii"
     },
     "pageDescriptions": {
       "default": "Katsumii: Offline-Trading-Journal für Prop-Firm- und Funded-Trader. Trades erfassen, Challenge-Regeln verfolgen, Analytics nutzen. Einmalige Lizenz, lokale Daten.",
@@ -2105,12 +2093,11 @@
       "terms": "Lies die Bedingungen für Kauf, Download, Lizenzierung und Nutzung von Katsumii.",
       "security": "Wie du eine Sicherheitslücke in Katsumii meldest und was danach passiert.",
       "changelog": "Versionshinweise zur Katsumii-Desktop-App, die neueste Version zuerst.",
-      "download": "Das Katsumii Trading-Journal für Windows ist bald verfügbar. Systemanforderungen und Hinweise zu Updates.",
+      "download": "So bekommst du das Katsumii Trading-Journal für Windows. Systemanforderungen und Hinweise zu Updates.",
       "welcome": "Eine geführte Einführung in Katsumii und die ersten Schritte, um dein Trading-Journal sinnvoll zu nutzen.",
       "bugreport": "Melde einen Katsumii-Fehler und teile Reproduktionsschritte, damit wir das Problem untersuchen können.",
       "sandbox": "Arbeitsstand der kommenden Katsumii-Entwicklerseite.",
-      "notFound": "Diese Katsumii-Seite existiert nicht oder wurde verschoben.",
-      "mediacenter": "Midomii Mediacenter ist ein Windows-Mediacenter für deine eigenen Filme, Serien, Musik, Radio und Live-TV – lokal und ohne Konto. Noch in Entwicklung."
+      "notFound": "Diese Katsumii-Seite existiert nicht oder wurde verschoben."
     },
     "cta": {
       "getKatsumii": "Katsumii holen",
@@ -2168,9 +2155,6 @@
       "label": "Bug-Bericht",
       "title": "Einen Fehler entdeckt?",
       "description": "Beschreib uns, was passiert ist — wir schauen uns das an. Falls möglich, füge bitte Schritte zur Reproduktion hinzu."
-    },
-    "direct": {
-      "prefix": "Lieber direkt schreiben?"
     }
   },
   "notFoundPage": {
@@ -2515,7 +2499,8 @@
       {
         "title": "9. Katsumii-App: Lizenzaktivierung und Update-Prüfung",
         "paragraphs": [
-          "Lizenzaktivierung und Demo: Wenn du die Demo startest, eine Lizenz aktivierst oder deaktivierst oder die App sie erneut prüft, kontaktiert die App das Katsumii-Lizenzgateway unter license.katsumii.com. Bei Lite und Professional wird drei Tage nach der letzten erfolgreichen Prüfung eine neue fällig, während du die App nutzt; ist das Gateway nicht erreichbar, wird höchstens einmal am Tag erneut versucht. Das Gateway führt die Lizenzaktion bei Dodo Payments aus und gibt eine signierte, an dein Gerät gebundene Lizenzbestätigung zurück.",
+          "Lizenzaktivierung und Demo: Wenn du die Demo startest, eine Lizenz aktivierst oder deaktivierst oder die App sie erneut prüft, kontaktiert die App das Katsumii-Lizenzgateway, das wir unter license.yunamii.com betreiben. Bei Lite und Professional wird drei Tage nach der letzten erfolgreichen Prüfung eine neue fällig, während du die App nutzt; ist das Gateway nicht erreichbar, wird höchstens einmal am Tag erneut versucht. Das Gateway führt die Lizenzaktion bei Dodo Payments aus und gibt eine signierte, an dein Gerät gebundene Lizenzbestätigung zurück.",
+          "Das Gateway läuft auf Cloudflare Workers mit einer Cloudflare-D1-Datenbank. Es speichert deinen Lizenzschlüssel, deinen Demo-Zugang und deine Gerätekennung nicht im Klartext, sondern nur als schlüsselgebundene Hashwerte, zusammen mit der Instanzkennung, der Edition, dem Startdatum der Demo, der Zahlungsreferenz eines Upgrades und Zeitstempeln. Diese Einträge werden so lange gespeichert, wie sie für den Betrieb der Lizenz und zur Verhinderung einer wiederholten Demo nötig sind. Deine IP-Adresse dient der Begrenzung der Anfragezahl und wird nicht in diese Datenbank geschrieben. Wenn du in der App von Lite auf Professional upgradest, erzeugt das Gateway bei Dodo Payments einen Checkout mit einer pseudonymen Lizenzreferenz, und die App öffnet ihn in deinem Browser.",
           "Dabei werden der Lizenzschlüssel (nicht bei der Demo), der Aktivierungsstatus, eine Kennung und ein Name deiner Installation, eine pseudonyme Gerätekennung, die die App aus einer Rechnerkennung deines Betriebssystems und dem Datenordner der Installation ableitet, sowie technische Verbindungsdaten (IP-Adresse, Zeitpunkt) verarbeitet. Die Gerätekennung bindet die Lizenz an dein Gerät und stellt sicher, dass die Demo pro Gerät nur einmal vergeben wird. Der Name der Installation enthält ihre ersten acht Zeichen und wird mit deiner Aktivierung bei Dodo Payments gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung) sowie Art. 6 Abs. 1 lit. f DSGVO (Missbrauchsschutz). Trading-Daten, Journalinhalte oder Screenshots werden nicht übertragen. Eine bezahlte Lizenz bleibt nach der letzten erfolgreichen Prüfung bis zu sieben Tage offline nutzbar; die Demo endet nach 21 Tagen.",
           "Update-Prüfung: Die App kann prüfen, ob eine neuere Version verfügbar ist. Die Prüfung ist standardmäßig ausgeschaltet und läuft nur, wenn du sie selbst auslöst oder die automatische Prüfung aktivierst. Dabei wird eine statische Datei von www.katsumii.com abgerufen; deine installierte Version wird nicht übertragen, der Vergleich findet auf deinem Gerät statt. Der Server erhält nur technische Verbindungsdaten (IP-Adresse, Zeitpunkt, die allgemeine Kennung „Katsumii-Desktop“). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO für eine von dir ausgelöste Prüfung und deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO) für die automatische Prüfung, die du jederzeit abschalten kannst.",
           "Über die in diesem und im folgenden Abschnitt beschriebenen Funktionen hinaus sendet die App keine Telemetrie-, Nutzungs- oder Absturzdaten an uns oder Dritte."
@@ -2539,14 +2524,14 @@
       {
         "title": "12. Empfänger und Auftragsverarbeiter",
         "paragraphs": [
-          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting der Website und der Update-Datei) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Dodo Payments handelt als eigenständiger Verantwortlicher, und unser Lizenzgateway gibt dorthin nur die für deine Lizenz nötigen Daten weiter. Nutzt du Wechselkurse oder eine Broker-Anbindung, kontaktiert dein Gerät den jeweiligen Anbieter direkt.",
+          "Wir setzen Dienstleister nur ein, soweit dies in dieser Erklärung beschrieben ist: GitHub (Hosting der Website und der Update-Datei), Cloudflare, Inc. (Hosting des Lizenzgateways) und Umami Software (Webanalyse) verarbeiten Daten als Auftragsverarbeiter bzw. auf Grundlage entsprechender Datenschutzvereinbarungen; Dodo Payments handelt als eigenständiger Verantwortlicher, und unser Lizenzgateway gibt dorthin nur die für deine Lizenz nötigen Daten weiter. Nutzt du Wechselkurse oder eine Broker-Anbindung, kontaktiert dein Gerät den jeweiligen Anbieter direkt.",
           "Eine darüber hinausgehende Weitergabe personenbezogener Daten findet nicht statt, es sei denn, wir sind gesetzlich dazu verpflichtet (z. B. gegenüber Behörden) oder sie ist zur Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen erforderlich."
         ]
       },
       {
         "title": "13. Datenübermittlung in Drittländer",
         "paragraphs": [
-          "Einige der genannten Dienstleister haben ihren Sitz in den USA. Soweit personenbezogene Daten in die USA oder andere Drittländer übermittelt werden, stützen wir dies auf einen Angemessenheitsbeschluss der EU-Kommission — insbesondere das EU-U.S. Data Privacy Framework bei zertifizierten Anbietern wie GitHub — oder auf die EU-Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO, ergänzt um zusätzliche Schutzmaßnahmen, wo erforderlich."
+          "Einige der genannten Dienstleister haben ihren Sitz in den USA. Soweit personenbezogene Daten in die USA oder andere Drittländer übermittelt werden, stützen wir dies auf einen Angemessenheitsbeschluss der EU-Kommission — insbesondere das EU-U.S. Data Privacy Framework bei zertifizierten Anbietern wie GitHub und Cloudflare — oder auf die EU-Standardvertragsklauseln gemäß Art. 46 Abs. 2 lit. c DSGVO, ergänzt um zusätzliche Schutzmaßnahmen, wo erforderlich."
         ]
       },
       {
@@ -2604,7 +2589,7 @@
       {
         "title": "20. Änderungen dieser Datenschutzerklärung",
         "paragraphs": [
-          "Stand dieser Datenschutzerklärung: 14. Dezember 2026. Wir passen diese Erklärung an, wenn sich unsere Dienste, die eingesetzten Anbieter oder die Rechtslage ändern. Die jeweils aktuelle Fassung ist unter katsumii.com/privacy abrufbar."
+          "Stand dieser Datenschutzerklärung: 16. Dezember 2026. Wir passen diese Erklärung an, wenn sich unsere Dienste, die eingesetzten Anbieter oder die Rechtslage ändern. Die jeweils aktuelle Fassung ist unter katsumii.com/privacy abrufbar."
         ]
       }
     ]
@@ -2639,14 +2624,14 @@
   "downloadPage": {
     "hero": {
       "label": "Download",
-      "title": "Bald verfügbar",
-      "description": "Katsumii für Windows steht noch nicht zum Herunterladen bereit."
+      "title": "So bekommst du Katsumii",
+      "description": "Den Windows-Installer bekommst du mit deiner Lizenz."
     },
     "sections": [
       {
-        "title": "1. Aktueller Stand",
+        "title": "1. So bekommst du den Installer",
         "paragraphs": [
-          "Wir arbeiten noch am Installer. Sobald er fertig ist, findest du ihn auf dieser Seite."
+          "Der Checkout läuft über Dodo Payments. Sobald die Zahlung durch ist, mailen sie dir den Download-Link und deinen Lizenzschlüssel; beides bekommst du auch erneut im Kundenportal von Dodo Payments."
         ]
       },
       {
@@ -2713,15 +2698,15 @@
       "open": "Stern öffnen"
     },
     "galaxy": {
-      "aria": "Interaktive Karte der Katsumii-Galaxie mit den fünf Apps",
+      "aria": "Interaktive Karte der Katsumii-Galaxie mit den drei Apps",
       "eyebrow": "Software-Studio",
       "h1": {
-        "pre": "Fünf Systeme.",
+        "pre": "Drei Systeme.",
         "em": "Eine Galaxie"
       },
       "sub": "Jede Katsumii-App ist ein eigenes Sternensystem. Finde eines auf der Karte – mit der Maus bremst du die Galaxie und fokussierst es.",
       "subTouch": "Jede Katsumii-App ist ein eigenes Sternensystem. Finde eines auf der Karte – tippe darauf, um die Galaxie zu bremsen und es zu fokussieren, tippe erneut, um es zu öffnen.",
-      "readout": "Katsumii-Galaxie · 5 Systeme kartiert · weitere unerforscht",
+      "readout": "Katsumii-Galaxie · 3 Systeme kartiert · weitere unerforscht",
       "hint": "Dreht sich langsam · 1 Umdrehung ≈ 5 Min.",
       "open": "System öffnen",
       "soon": "Details folgen bald",
@@ -2809,160 +2794,6 @@
       "name": "Tidii Cleaner",
       "tagline": "Ein aufgeräumter Rechner, ganz leise.",
       "desc": "Hält deinen PC aufgeräumt. Kostenlos herunterladen. Details folgen in Kürze."
-    },
-    "mediacenter": {
-      "name": "Midomii Mediacenter",
-      "tagline": "Alles, was du abspielst, ein ruhiges Zuhause.",
-      "desc": "Ein Windows-Mediacenter für deine eigenen Filme, Serien, Musik, Radio und Live-TV. Lokal, ohne Konto. In Entwicklung – noch kein Download."
-    }
-  },
-  "mediacenterPage": {
-    "hero": {
-      "eyebrow": "In Entwicklung · Windows",
-      "brandSub": "In Entwicklung",
-      "h1": {
-        "pre": "Filme, Serien, Musik, Radio.",
-        "em": "Ein ruhiges Zuhause"
-      },
-      "sub": "Midomii Mediacenter bringt deine eigene Bibliothek und Live-Quellen in einer ruhigen Windows-App zusammen: ein schneller Player im Zentrum, nichts in der Cloud, kein Konto.",
-      "chips": [
-        "Windows-Desktop",
-        "Lokal gespeichert",
-        "Ohne Konto",
-        "In Entwicklung"
-      ],
-      "cta": "Entwicklung verfolgen",
-      "more": "Was drinsteckt"
-    },
-    "dev": {
-      "title": "Noch in Entwicklung.",
-      "copy": "Das hier ist eine Vorschau auf das, was wir bauen. Es gibt noch keinen Download, keinen Preis und keinen Veröffentlichungstermin. Unten siehst du, was schon funktioniert und was wir noch prüfen – nichts davon ist ein Versprechen, bevor es auf echter Hardware getestet wurde.",
-      "link": "Sag uns, was du brauchst"
-    },
-    "inside": {
-      "eyebrow": "Was drinsteckt",
-      "title": {
-        "pre": "Eine Bibliothek für",
-        "em": "alles, was du abspielst"
-      },
-      "sub": "Lokale Dateien bleiben, wo sie sind. Midomii beobachtet deine Ordner, sortiert sie und hält sich dann zurück.",
-      "items": [
-        {
-          "title": "Filme & Serien",
-          "copy": "Poster, Handlung und Besetzung holt die App für dich. Serien kennen ihre Folgen, die nächste startet von selbst, und ein Kalender zeigt, was als Nächstes läuft."
-        },
-        {
-          "title": "Musik",
-          "copy": "Alben, Künstler und Playlists mit Warteschlange, Überblenden, Songtexten, Equalizer und Einschlaf-Timer. Medientasten funktionieren, Tags lassen sich bearbeiten."
-        },
-        {
-          "title": "Radio & Podcasts",
-          "copy": "Suche Internetradios und Podcasts, folge Feeds und höre sie neben deiner eigenen Musik."
-        },
-        {
-          "title": "Live-TV",
-          "copy": "Lade deine M3U-Playlist samt Programmführer und schau Live-Sender im selben Player."
-        },
-        {
-          "title": "Ein ernstzunehmender Player",
-          "copy": "Gebaut auf mpv: jeder Codec, HDR, Farb-LUTs und Untertitel zum Reinziehen – auf Wunsch auf deinem eigenen PC übersetzt. Seitenverhältnis, Tempo, Zoom und Drehung nach Bedarf."
-        },
-        {
-          "title": "Dein Wohnzimmer",
-          "copy": "Profile mit PIN und Kinderprofil, Gamecontroller, Übertragen auf den Fernseher und eine Web-Fernbedienung fürs Handy im Heimnetz."
-        }
-      ]
-    },
-    "shots": {
-      "eyebrow": "In Bildern",
-      "title": {
-        "pre": "Ein Blick auf",
-        "em": "den aktuellen Stand"
-      },
-      "sub": "Screenshots aus dem Entwicklungs-Build mit einer Demo-Bibliothek aus erfundenen Titeln. Gestaltung und Texte ändern sich noch.",
-      "items": [
-        {
-          "caption": "Start",
-          "alt": "Startseite von Midomii Mediacenter mit Weiterschauen-Hero und angefangenen Filmen"
-        },
-        {
-          "caption": "Filmseite",
-          "alt": "Filmseite von Midomii Mediacenter mit Handlung, Besetzung, Genres und Fortsetzen-Knopf"
-        },
-        {
-          "caption": "Bibliothek",
-          "alt": "Bibliothek von Midomii Mediacenter mit Postern von Filmen und Serien"
-        },
-        {
-          "caption": "Musik",
-          "alt": "Musikansicht von Midomii Mediacenter mit Alben und Player-Leiste"
-        },
-        {
-          "caption": "Serien",
-          "alt": "Serienseite von Midomii Mediacenter mit der Folgenliste"
-        }
-      ]
-    },
-    "status": {
-      "eyebrow": "Ehrlicher Stand",
-      "title": {
-        "pre": "Was läuft,",
-        "em": "und was wir noch prüfen"
-      },
-      "sub": "Wir testen auf einem PC. Diese Teile haben noch keine echte Hardware gesehen.",
-      "works": {
-        "label": "Läuft in unseren Tests",
-        "items": [
-          "Bibliothek für Filme, Serien und Musik mit automatischer Ordnerüberwachung",
-          "Player mit HDR, Untertiteln sowie Ton- und Bildeinstellungen",
-          "Playlists, Warteschlange, Songtexte, Equalizer und Einschlaf-Timer",
-          "Radio, Podcasts und Live-TV aus deinen eigenen Playlists",
-          "Profile mit PIN, Sicherung und Wiederherstellung",
-          "Web-Fernbedienung im Heimnetz (auf demselben PC getestet)"
-        ]
-      },
-      "testing": {
-        "label": "Wird noch geprüft",
-        "items": [
-          "Übertragen auf einen echten Fernseher",
-          "Tastenbelegung des PlayStation-5-Controllers",
-          "DVDs und Blu-rays",
-          "Abgleich mit dem Trakt-Konto",
-          "Zugriff mit Handy und Tablet im Heim-WLAN",
-          "HDR-Ausgabe auf einem echten HDR-Bildschirm"
-        ]
-      }
-    },
-    "calm": {
-      "eyebrow": "Ruhig gemacht",
-      "title": {
-        "pre": "Lokal.",
-        "em": "Nativ. Privat"
-      },
-      "items": [
-        {
-          "title": "Deine Dateien bleiben deine",
-          "copy": "Die Bibliothek ist eine einzelne Datei auf deinem PC. Nichts wird hochgeladen, und es gibt kein Konto."
-        },
-        {
-          "title": "Natives Windows",
-          "copy": "Eine Windows-App ohne Browser-Engine im Inneren – schnell geöffnet und genügsam im Speicher."
-        },
-        {
-          "title": "Kein Streamingdienst",
-          "copy": "Midomii spielt, was du besitzt, und offene Quellen wie Radio und Podcasts. Keine Anmeldung bei Streamingdiensten."
-        }
-      ],
-      "spec": "Windows-Desktop · Noch nicht veröffentlicht"
-    },
-    "cta": {
-      "title": {
-        "pre": "Willst du den Bau",
-        "em": "verfolgen"
-      },
-      "sub": "Sag uns, was du dir von einem Mediacenter wünschst – wir formen es noch.",
-      "button": "Kontakt aufnehmen",
-      "studio": "Alle Studio-Apps"
     }
   }
 }

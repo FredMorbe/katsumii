@@ -20,6 +20,7 @@
       <article
         v-for="tier in tiers"
         :key="tier.key"
+        :id="tier.anchor"
         class="v6p-card v6-reveal"
         :class="{ hot: tier.highlighted }"
       >
@@ -33,9 +34,9 @@
           <span v-if="tier.priceNote" class="v6p-price-note">/ {{ tier.priceNote }}</span>
         </div>
 
-        <span class="v6-btn-static" :class="tier.highlighted ? 'v6-btn' : 'v6p-ghost-btn'" aria-disabled="true">
-          {{ tier.free ? t('pricingPage.launch.free') : t('pricingPage.launch.paid') }}
-        </span>
+        <a v-if="tier.checkoutUrl" :href="tier.checkoutUrl" :class="tier.highlighted ? 'v6-btn' : 'v6p-ghost-btn'">
+          {{ t('pricingPage.launch.buy', { name: tier.name }) }}
+        </a>
 
         <div class="v6p-meta">
           <div>
@@ -200,6 +201,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from "vue"
 import { useI18n } from "vue-i18n"
 import { initMagnetic, initV6Reveals } from "../v6/motion.js"
 import { pagePath } from "../utils/routes.js"
+import { CHECKOUT_URLS } from "../data/checkout.js"
 
 const { t, tm, rt } = useI18n()
 const list = (key) => (tm(key) || []).map(rt)
@@ -238,8 +240,11 @@ const tiers = computed(() => {
   const demo = tm("pricingPage.tiers.demo")
   const light = tm("pricingPage.tiers.light")
   const pro = tm("pricingPage.tiers.professional")
-  const shape = (tier, { highlighted = false, free = false, displayFeatures } = {}) => ({
+  /* anchor: the app links to /pricing#lite and /pricing#pro */
+  const shape = (tier, { anchor, highlighted = false, displayFeatures } = {}) => ({
     key: tier.name,
+    anchor,
+    checkoutUrl: CHECKOUT_URLS[anchor] || null,
     name: tier.name,
     price: tier.price,
     priceNote: tier.priceNote || null,
@@ -247,7 +252,6 @@ const tiers = computed(() => {
     displayFeatures: displayFeatures || tier.features,
     cta: tier.cta,
     highlighted,
-    free,
     seats: tier.seats,
     seatsLabel: tier.seatsLabel,
     entries: tier.entries,
@@ -255,9 +259,9 @@ const tiers = computed(() => {
     inclusionLabel: tier.inclusionLabel,
   })
   return [
-    shape(demo, { free: true }),
-    shape(pro, { highlighted: true, displayFeatures: pro.features.slice(1) }),
-    shape(light),
+    shape(demo, { anchor: "demo" }),
+    shape(pro, { anchor: "pro", highlighted: true, displayFeatures: pro.features.slice(1) }),
+    shape(light, { anchor: "lite" }),
   ]
 })
 
@@ -335,6 +339,7 @@ onBeforeUnmount(() => {
 }
 .v6p-card {
   position: relative;
+  scroll-margin-top: 6rem;
   display: flex;
   flex-direction: column;
   padding: 1.8rem 1.6rem;

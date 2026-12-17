@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.29.0",
+    "date": "2026-12-17",
+    "title": "Ready for sales",
+    "changes": [
+      "Buttons that said the app is coming soon now lead to the prices, and the preview notice on the landing page is gone",
+      "The footer links to the refund rules, and the pricing page is prepared for checkout buttons; the app’s links to a plan now land on its card",
+      "The download page and the manual explain that the installer comes with the license; bug reports go by email",
+      "The privacy policy names the licence server address and its host, Cloudflare",
+      "The page of another product is gone, so this site is about Katsumii only"
+    ]
+  },
+  {
     "version": "0.28.0",
     "date": "2026-12-16",
     "title": "The manual in German and Traditional Chinese",

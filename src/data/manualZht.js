@@ -13,7 +13,7 @@ export default [
         title: "安裝與系統需求",
         body: [
           "Katsumii 是 Windows 桌面應用程式。你的交易日誌儲存在自己的電腦上，使用時不需要任何帳號或雲端服務。",
-          { note: "Katsumii 目前尚未開放下載。安裝程式發布後，本網站的下載頁面會公告。" },
+          { note: "Windows 安裝程式隨授權一起提供：購買後，Dodo Payments 會用 Email 寄給你下載連結與授權金鑰，兩者也能在 Dodo Payments 客戶入口再次取得。" },
           { h: "系統需求" },
           { ul: [
             "Windows 10 或 11，64 位元",
@@ -660,7 +660,7 @@ export default [
         body: [
           "你的交易、日誌與截圖都留在自己的電腦上。應用程式只會為了以下事項連上網路：",
           { ul: [
-            "開始試用，以及啟用或驗證授權（license.katsumii.com）",
+            "開始試用，以及啟用或驗證授權（license.yunamii.com）",
             "與你連接的券商進行 API 同步",
             "即時匯率（需由你啟用）",
             "更新檢查（需由你啟用）",

@@ -325,17 +325,6 @@
       "body": "El uso de la API puede ser de pago y depende de tu bróker. Katsumii funciona con integraciones de brókers solo si tienes la clave API correspondiente."
     }
   },
-  "previewNotice": {
-    "eyebrow": "Vista previa de desarrollo",
-    "ariaBrand": "Katsumii — offline trading journal",
-    "tagline": "offline trading journal",
-    "titleA": "Un primer vistazo a",
-    "titleB": "lo que está tomando forma.",
-    "body1": "Estás viendo una vista previa temprana del desarrollo, no la experiencia final de Katsumii. Los datos, textos, imágenes y capturas que aparecen en esta web son marcadores de posición y no representan el Katsumii Trading Journal definitivo.",
-    "body2": "Si la curiosidad ya ha podido contigo, eres más que bienvenido a echar un vistazo por adelantado.",
-    "button": "Explorar la vista previa",
-    "footnote": "El contenido de la vista previa no es definitivo"
-  },
   "modePages": {
     "ui": {
       "ariaMetrics": "Métricas del cockpit",

@@ -40,17 +40,6 @@ export const PRODUCTS = [
     star: { x: 41.9, y: 75 },
     galaxy: { r: 0.52, th: -0.55 },
   },
-  {
-    key: "mediacenter",
-    path: "/mediacenter",
-    page: "/mediacenter",
-    status: "dev",
-    platform: "desktop",
-    price: "tbd",
-    accent: { dark: ["#5aa2ff", "#9cc6ff"], light: ["#1d4ed8", "#1e40af"] },
-    star: { x: 55, y: 52 },
-    galaxy: { r: 0.62, th: 3.2 },
-  },
 ]
 
 export const productByKey = (key) => PRODUCTS.find((p) => p.key === key)

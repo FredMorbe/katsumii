@@ -4,7 +4,6 @@
     <div class="v6-noise" aria-hidden="true"></div>
     <div class="v6-progress" aria-hidden="true"><span ref="progressEl"></span></div>
 
-    <PreviewNoticeModal v-if="isLandingRoute" />
     <V6Lightbox />
 
     <!-- NAV -->
@@ -103,7 +102,7 @@
             <path d="M20.4 14.2A8.4 8.4 0 0 1 9.8 3.6a8.4 8.4 0 1 0 10.6 10.6z" />
           </svg>
         </button>
-        <span v-if="!isStudio" class="v6-btn v6-btn-sm v6-btn-static" aria-disabled="true">{{ t('shell.comingSoon') }}</span>
+        <RouterLink v-if="!isStudio" :to="`/${lang}/pricing`" class="v6-btn v6-btn-sm">{{ t('shell.cta') }}</RouterLink>
         <button
           type="button"
           class="v6-menu-toggle"
@@ -168,7 +167,7 @@
             <RouterLink :to="`/${lang}/faq`">{{ t('shell.nav.faq') }}</RouterLink>
           </div>
           <template v-if="!isStudio">
-            <span class="v6-btn v6-btn-static" aria-disabled="true">{{ t('shell.comingSoon') }}</span>
+            <RouterLink :to="`/${lang}/pricing`" class="v6-btn">{{ t('shell.cta') }}</RouterLink>
             <p class="v6-mobile-note">{{ t('shell.mobile.note') }}</p>
           </template>
         </nav>
@@ -263,6 +262,8 @@
           <p class="v6-footer-head">{{ t('shell.footer.legal') }}</p>
           <RouterLink :to="`/${lang}/privacy`">{{ t('shell.footer.privacy') }}</RouterLink>
           <RouterLink :to="`/${lang}/terms`">{{ t('shell.footer.terms') }}</RouterLink>
+          <!-- terms section 6 holds prices, refunds and withdrawal rights -->
+          <RouterLink :to="`/${lang}/terms#section-5`">{{ t('shell.footer.refunds') }}</RouterLink>
           <RouterLink :to="`/${lang}/impressum`">{{ t('shell.footer.imprint') }}</RouterLink>
           <RouterLink :to="`/${lang}/security`">{{ t('shell.footer.security') }}</RouterLink>
           <button type="button" @click="openSettings">{{ t('consent.settings') }}</button>
@@ -280,13 +281,12 @@
 <script setup>
 import { computed, inject, nextTick, onBeforeUnmount, onMounted, provide, ref, watch } from "vue"
 import { useI18n } from "vue-i18n"
-import { useRoute } from "vue-router"
+import { useRoute, useRouter } from "vue-router"
 import { createV6Background } from "../../v6/gl.js"
 import { initMagnetic, prefersReducedMotion } from "../../v6/motion.js"
 import { normalizeLocale } from "../../utils/routes.js"
 import { PRODUCTS } from "../../utils/products.js"
 import { useConsent } from "../../composables/useConsent.js"
-import PreviewNoticeModal from "./PreviewNoticeModal.vue"
 import V6LangSwitch from "./V6LangSwitch.vue"
 import V6Lightbox from "./V6Lightbox.vue"
 import changelog from "../../../changelog.json"
@@ -328,6 +328,7 @@ const MOBILE_GROUPS = [
 ]
 
 const route = useRoute()
+const router = useRouter()
 const isDark = inject("isDark")
 const toggleTheme = inject("toggleTheme")
 const isLandingRoute = computed(() => route.meta.canonicalPath === "/app")
@@ -557,6 +558,10 @@ onMounted(() => {
   window.addEventListener("keydown", onKeydown)
   cleanups.push(() => window.removeEventListener("keydown", onKeydown))
   onScroll()
+
+  // Direct load of an anchor link (the app opens /pricing#pro): this shell is
+  // loaded async, so the router scrolls before the page exists. Jump again here.
+  router.isReady().then(() => nextTick()).then(() => document.getElementById(route.hash.slice(1))?.scrollIntoView({ behavior: "instant" }))
 })
 
 onBeforeUnmount(() => {

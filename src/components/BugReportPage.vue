@@ -8,13 +8,8 @@
       </header>
 
       <div class="v6b-panel">
-        <span class="v6-btn v6-btn-static" aria-disabled="true">{{ t('shell.comingSoon') }}</span>
+        <a href="mailto:bugs@katsumii.com" class="v6-btn">bugs@katsumii.com</a>
       </div>
-
-      <p class="v6b-direct">
-        {{ t('bugReportPage.direct.prefix') }}
-        <a href="mailto:bugs@katsumii.com">bugs@katsumii.com</a>
-      </p>
     </section>
   </main>
 </template>
@@ -50,18 +45,4 @@ const { t } = useI18n()
 .v6.light .v6b-panel {
   background: linear-gradient(165deg, rgba(255, 255, 255, 0.72), rgba(238, 244, 240, 0.4));
 }
-
-.v6b-direct {
-  margin: 1.8rem 0 0;
-  text-align: center;
-  font-size: 0.88rem;
-  color: var(--v6-muted);
-}
-.v6b-direct a {
-  color: var(--v6-gold);
-  text-decoration: none;
-  border-bottom: 1px solid var(--v6-line-strong);
-  transition: color 0.2s ease;
-}
-.v6b-direct a:hover { color: var(--v6-gold-hi); }
 </style>

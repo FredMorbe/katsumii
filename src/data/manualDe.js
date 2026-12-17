@@ -12,7 +12,7 @@ export default [
         title: "Installation und Systemanforderungen",
         body: [
           "Katsumii ist eine Desktop-App für Windows. Dein Journal wird auf deinem eigenen Computer gespeichert, und du brauchst weder ein Konto noch einen Cloud-Dienst, um es zu nutzen.",
-          { note: "Katsumii steht noch nicht zum Download bereit. Die Download-Seite dieser Website kündigt an, sobald das Installationsprogramm veröffentlicht ist." },
+          { note: "Den Windows-Installer bekommst du mit deiner Lizenz: Nach dem Kauf mailt dir Dodo Payments den Download-Link und deinen Lizenzschlüssel. Beides bekommst du auch erneut im Kundenportal von Dodo Payments." },
           { h: "Systemanforderungen" },
           { ul: [
             "Windows 10 oder 11, 64-Bit",
@@ -659,7 +659,7 @@ export default [
         body: [
           "Deine Trades, dein Journal und deine Screenshots bleiben auf deinem Computer. Die App verbindet sich nur für Folgendes mit dem Internet:",
           { ul: [
-            "Demo starten sowie eine Lizenz aktivieren oder prüfen (license.katsumii.com)",
+            "Demo starten sowie eine Lizenz aktivieren oder prüfen (license.yunamii.com)",
             "API Sync, mit dem Broker, den du verbindest",
             "Live-Wechselkurse, wenn du sie aktivierst",
             "Die Update-Suche, wenn du sie aktivierst",

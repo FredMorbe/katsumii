@@ -391,8 +391,6 @@
 }
 .v6-btn-sm { padding: 0.55rem 1.15rem; font-size: 0.85rem; }
 .v6-btn-lg { padding: 1.05rem 2.2rem; font-size: 1.05rem; }
-/* non-interactive "Coming soon" pill — looks like a button, is none */
-.v6-btn-static { pointer-events: none; cursor: default; user-select: none; }
 .v6-quiet {
   display: inline-flex;
   align-items: center;

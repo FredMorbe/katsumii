@@ -17,7 +17,7 @@
           <span class="v6-hero-ownership">{{ t('landing.hero.ownership') }}</span>
         </p>
         <div class="v6-hero-actions v6-copy-glow v6-load v6-load-3">
-          <span class="v6-btn v6-btn-static" aria-disabled="true">{{ t('landing.hero.ctaPrimary') }}</span>
+          <RouterLink :to="`/${lang}/pricing`" class="v6-btn">{{ t('landing.hero.ctaPrimary') }}</RouterLink>
           <a href="#story" class="v6-quiet v6-magnetic">{{ t('landing.hero.ctaSecondary') }} <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -259,7 +259,7 @@
       <h2 class="v6-cta-title v6-reveal">{{ t('landing.cta.titleA') }}<br /><em>{{ t('landing.cta.titleB') }}</em></h2>
       <p class="v6-cta-sub v6-reveal">{{ t('landing.cta.sub') }}</p>
       <div class="v6-cta-actions v6-reveal">
-        <span class="v6-btn v6-btn-lg v6-btn-static" aria-disabled="true">{{ t('landing.cta.primary') }}</span>
+        <RouterLink :to="`/${lang}/pricing`" class="v6-btn v6-btn-lg">{{ t('landing.cta.primary') }}</RouterLink>
         <RouterLink :to="`/${lang}/features`" class="v6-quiet">{{ t('landing.cta.secondary') }}</RouterLink>
       </div>
     </section>
