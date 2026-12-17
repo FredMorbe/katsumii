@@ -35,7 +35,7 @@
         </div>
 
         <a v-if="tier.checkoutUrl" :href="tier.checkoutUrl" :class="tier.highlighted ? 'v6-btn' : 'v6p-ghost-btn'">
-          {{ t('pricingPage.launch.buy', { name: tier.name }) }}
+          {{ tier.anchor === 'demo' ? t('pricingPage.launch.demo') : t('pricingPage.launch.buy', { name: tier.name }) }}
         </a>
 
         <div class="v6p-meta">
@@ -201,7 +201,7 @@ import { computed, onBeforeUnmount, onMounted, ref } from "vue"
 import { useI18n } from "vue-i18n"
 import { initMagnetic, initV6Reveals } from "../v6/motion.js"
 import { pagePath } from "../utils/routes.js"
-import { CHECKOUT_URLS } from "../data/checkout.js"
+import { CHECKOUT_URLS, DEMO_DOWNLOAD_URL } from "../data/checkout.js"
 
 const { t, tm, rt } = useI18n()
 const list = (key) => (tm(key) || []).map(rt)
@@ -244,7 +244,7 @@ const tiers = computed(() => {
   const shape = (tier, { anchor, highlighted = false, displayFeatures } = {}) => ({
     key: tier.name,
     anchor,
-    checkoutUrl: CHECKOUT_URLS[anchor] || null,
+    checkoutUrl: (anchor === "demo" ? DEMO_DOWNLOAD_URL : CHECKOUT_URLS[anchor]) || null,
     name: tier.name,
     price: tier.price,
     priceNote: tier.priceNote || null,

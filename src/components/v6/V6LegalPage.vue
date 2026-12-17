@@ -37,6 +37,7 @@
           <p class="v6-eyebrow"><i></i>{{ t(`${prefix}.hero.label`) }}</p>
           <h1 class="v6-h1 v6l-title">{{ t(`${prefix}.hero.title`) }}<b class="v6-dot">.</b></h1>
           <p class="v6l-sub">{{ t(`${prefix}.hero.description`) }}</p>
+          <slot name="hero" />
         </header>
 
         <article

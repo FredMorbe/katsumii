@@ -5,3 +5,8 @@ export const CHECKOUT_URLS = {
   lite: "",
   pro: "",
 }
+
+/* The demo is the same installer, served by GitHub Releases of this repository.
+   "latest" follows the newest release that is not a pre-release, so every
+   release has to carry a file of exactly this name. */
+export const DEMO_DOWNLOAD_URL = "https://github.com/FredMorbe/katsumii/releases/latest/download/Katsumii-Setup.exe"

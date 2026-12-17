@@ -1,5 +1,13 @@
 [
   {
+    "version": "0.30.0",
+    "date": "2026-12-17",
+    "title": "Download the demo",
+    "changes": [
+      "The pricing page and the download page offer the free 21-day demo for Windows"
+    ]
+  },
+  {
     "version": "0.29.0",
     "date": "2026-12-17",
     "title": "Ready for sales",

@@ -1863,7 +1863,8 @@
       "seeFeatures": "查看所有功能"
     },
     "launch": {
-      "buy": "購買 {name}"
+      "buy": "購買 {name}",
+      "demo": "下載試用版"
     },
     "onboarding": {
       "eyebrow": "從購買到第一筆交易",

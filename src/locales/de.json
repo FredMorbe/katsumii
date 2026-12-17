@@ -1863,7 +1863,8 @@
       "seeFeatures": "Alle Funktionen ansehen"
     },
     "launch": {
-      "buy": "{name} kaufen"
+      "buy": "{name} kaufen",
+      "demo": "Demo herunterladen"
     },
     "onboarding": {
       "eyebrow": "Vom Kauf zum ersten Trade",
